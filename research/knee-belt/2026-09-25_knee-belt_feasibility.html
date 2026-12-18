@@ -1,0 +1,411 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<div style="border:1px solid #888;padding:10px 14px;margin:12px auto;max-width:960px;font:14px/1.5 sans-serif"><b>Status (added 2026-12-18):</b> designed on paper only; nothing was built or tested. It is the basis of the DASH-02 study.<br>
+<b>Date of the study:</b> 2026-09-25. <b>Language:</b> English.<br>
+<b>Where things are now:</b> The robot model used is <a href="https://github.com/nathmo/running_robot/blob/f4d2cae/walk_mit/model/dash01.xml"><code>walk_mit/model/dash01.xml</code></a> in <code>nathmo/running_robot</code>. The text version is <a href="REPORT.md"><code>REPORT.md</code></a>.</div>
+
+<title>DASH-01 Belt Knee</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#EEF1F0; --surface:#FFFFFF; --ink:#14201C; --muted:#56655F; --line:#C9D2CE;
+  --accent:#0E6B64; --accent-soft:#D6ECE8; --warn:#A8520E; --warn-soft:#F6E5D5;
+  --bad:#A3302A; --good:#2F7A3A; --belt:#0E6B64; --metal:#8A9894; --part:#E3E8E6;
+  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#101614; --surface:#18201D; --ink:#E4EBE8; --muted:#9AAAA4; --line:#2E3A36;
+    --accent:#4FC1B5; --accent-soft:#16332F; --warn:#E39A55; --warn-soft:#3A2816;
+    --bad:#E4736B; --good:#71C27E; --belt:#4FC1B5; --metal:#6F7E79; --part:#25302C;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#101614; --surface:#18201D; --ink:#E4EBE8; --muted:#9AAAA4; --line:#2E3A36;
+  --accent:#4FC1B5; --accent-soft:#16332F; --warn:#E39A55; --warn-soft:#3A2816;
+  --bad:#E4736B; --good:#71C27E; --belt:#4FC1B5; --metal:#6F7E79; --part:#25302C;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;margin:0;padding-inline:16px;padding-block:0 64px}
+.wrap{max-width:980px;margin:0 auto}
+header.top{padding-block:40px 24px;border-bottom:2px solid var(--ink);display:grid;gap:12px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(40px,7vw,64px);line-height:1;margin:0;letter-spacing:.01em;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:30px;line-height:1.1;margin:0;letter-spacing:.01em;text-wrap:balance}
+h3{font-size:16px;font-weight:600;margin:0}
+p{margin:0;max-width:68ch}
+.lede{font-size:18px;max-width:64ch}
+.status{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-family:var(--mono);font-size:12px;padding:3px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted);background:var(--surface)}
+.chip.on{border-color:var(--accent);color:var(--accent)}
+.chip.off{text-decoration:line-through}
+section{padding-block:36px 8px;display:grid;gap:18px}
+.secnum{font-family:var(--mono);font-size:12px;color:var(--accent);letter-spacing:.08em}
+.verdict{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--accent);padding:20px 22px;display:grid;gap:14px}
+.verdict .big{font-family:var(--display);font-size:34px;font-weight:700;line-height:1.05;color:var(--accent)}
+ol.conds{margin:0;padding-left:22px;display:grid;gap:8px;max-width:72ch}
+ol.conds li::marker{font-family:var(--mono);color:var(--accent)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.fig{background:var(--surface);padding:14px 16px;display:grid;gap:4px;align-content:start}
+.fig .v{font-family:var(--display);font-size:34px;font-weight:600;line-height:1;font-variant-numeric:tabular-nums}
+.fig .l{font-size:13px;color:var(--muted);line-height:1.4}
+.fig .s{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.diagram{background:var(--surface);border:1px solid var(--line);padding:16px;overflow-x:auto}
+.diagram svg{display:block;width:100%;min-width:560px;height:auto}
+.caption{font-size:13px;color:var(--muted);max-width:80ch}
+.tbl{overflow-x:auto;border:1px solid var(--line);background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500;background:var(--bg)}
+tr:last-child td{border-bottom:0}
+tr.rec td{background:var(--accent-soft)}
+td.num{font-family:var(--mono);white-space:nowrap}
+.tag{font-family:var(--mono);font-size:11px;padding:1px 7px;border-radius:3px;white-space:nowrap}
+.tag.ok{color:var(--good);border:1px solid currentColor}
+.tag.no{color:var(--bad);border:1px solid currentColor}
+.tag.mid{color:var(--warn);border:1px solid currentColor}
+.spec{display:grid;grid-template-columns:minmax(140px,220px) 1fr;background:var(--surface);border:1px solid var(--line)}
+.spec dt,.spec dd{margin:0;padding:10px 14px;border-bottom:1px solid var(--line)}
+.spec dt{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.spec dd{font-size:15px}
+.spec dt:last-of-type,.spec dd:last-of-type{border-bottom:0}
+.watch{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.w{background:var(--surface);border:1px solid var(--line);padding:14px 16px;display:grid;gap:6px;align-content:start}
+.w .sev{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.w.hi .sev{color:var(--bad)} .w.md .sev{color:var(--warn)} .w.lo .sev{color:var(--muted)}
+.w p{font-size:14px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.panel{background:var(--surface);border:1px solid var(--line);padding:16px 18px;display:grid;gap:8px;align-content:start}
+.panel .k{font-family:var(--display);font-size:24px;font-weight:600}
+.note{background:var(--warn-soft);border:1px solid var(--line);padding:12px 16px;font-size:14px}
+ul.plain{margin:0;padding-left:20px;display:grid;gap:6px;max-width:76ch}
+.src{font-size:13px;color:var(--muted);display:grid;gap:6px;max-width:90ch;padding-left:20px;margin:0}
+.src a{color:var(--accent);word-break:break-word}
+code,.mono{font-family:var(--mono);font-size:.9em}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.nd{font-family:var(--mono);font-size:12px;color:var(--bad);border:1px solid currentColor;padding:0 5px;border-radius:3px}
+svg text{font-family:var(--mono)}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+</style>
+
+<div class="wrap">
+<header class="top">
+  <div class="eyebrow">DASH-01 · knee transmission study · 2026-09-25</div>
+  <h1>Belt-driven knee for DASH-01</h1>
+  <p class="lede">Can the knee pushrod be replaced by a timing belt, with the knee motor stacked on the hip axis? What belt, what to watch, and will it survive walking and running?</p>
+  <div class="status" aria-label="Maturity">
+    <span class="chip on">Designed: on paper</span>
+    <span class="chip off">Built</span>
+    <span class="chip off">Tested / validated</span>
+  </div>
+</header>
+
+<section id="verdict">
+  <div class="secnum">01 · VERDICT</div>
+  <div class="verdict">
+    <div class="big">Yes, usable, with five conditions.</div>
+    <p>A belt removes the 4-bar singularities and gives a constant knee ratio. The belt will not be what limits running. Size it for the motor's stall peak, carry the permanent preload in the structure, and plan for a tooth jump.</p>
+    <ol class="conds">
+      <li><b>Size for 144.5 N·m</b>, the measured AKE90-8 peak. Baseline: Gates Poly Chain GT Carbon <b>8MGT, 21 mm, 40-groove sprockets, 1:1</b>, which runs at 64 % of its catalogue rating at that peak.</li>
+      <li><b>Structure and bearings carry about 1.5–3 kN of shaft preload even at rest.</b> The thigh becomes a compression member. Printed parts and iglidur journal bearings are not adequate.</li>
+      <li><b>Use a fixed idler, never a spring tensioner</b>, because torque reverses every step.</li>
+      <li><b>Fit an absolute encoder at the knee.</b> A tooth jump shifts the knee zero, and the motor encoder cannot see it.</li>
+      <li><b>Put soft end stops on the knee side.</b> A hard stop at 20 rad/s puts about 86 N·m through the belt from rotor deceleration alone.</li>
+    </ol>
+  </div>
+  <div class="figs">
+    <div class="fig"><div class="v">0.47</div><div class="l">Current 4-bar knee/cam torque ratio at the standing pose. A 1:1 belt gives 1.0 everywhere.</div><div class="s">plant, calc/fourbar.py</div></div>
+    <div class="fig"><div class="v">2.84 kN</div><div class="l">Effective belt pull at 144.5 N·m on a 101.9 mm pitch-diameter sprocket</div><div class="s">F = τ / r</div></div>
+    <div class="fig"><div class="v">64 %</div><div class="l">Peak torque ÷ rated torque, 8MGT-21, 40 grooves, at 88 rpm</div><div class="s">Gates manual, 8 mm pitch tables</div></div>
+    <div class="fig"><div class="v">≈135 N/mm</div><div class="l">Belt pull per mm of width, about the same as Mini Cheetah's knee belt (≈132 N/mm)</div><div class="s">Katz 2019 + estimate</div></div>
+  </div>
+</section>
+
+<section id="layout">
+  <div class="secnum">02 · WHAT CHANGES</div>
+  <h2>From a 4-bar with a pose-dependent ratio to a constant-ratio belt</h2>
+  <div class="diagram" role="img" aria-label="Side view of the left leg: current four-bar pushrod on the left, proposed coaxial motors with belt on the right, drawn to plant geometry.">
+    <svg viewBox="0 0 600 440" xmlns="http://www.w3.org/2000/svg">
+      <g font-size="11">
+        <!-- panel A: current -->
+        <text x="20" y="16" fill="var(--muted)">A · CURRENT (plant geometry, 380 px/m)</text>
+                <rect x="32" y="22" width="150" height="16" fill="var(--part)" stroke="var(--line)"/>
+        <text x="36" y="34" fill="var(--muted)" font-size="9">body</text>
+        <circle cx="57.4" cy="30" r="17" fill="var(--surface)" stroke="var(--metal)" stroke-width="2"/>
+        <circle cx="152.4" cy="30" r="17" fill="var(--surface)" stroke="var(--metal)" stroke-width="2"/>
+        <line x1="57.4" y1="30" x2="103" y2="30" stroke="var(--warn)" stroke-width="5" stroke-linecap="round"/>
+        <line x1="103" y1="30" x2="130.4" y2="178.7" stroke="var(--warn)" stroke-width="3"/>
+        <line x1="152.4" y1="30" x2="152.4" y2="163" stroke="var(--ink)" stroke-width="7" stroke-linecap="round"/>
+        <polyline points="130.4,178.7 152.4,163 49.8,322.9 149.4,386.8" fill="none" stroke="var(--ink)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="152.4" cy="163" r="4" fill="var(--surface)" stroke="var(--ink)" stroke-width="2"/>
+        <circle cx="103" cy="30" r="3" fill="var(--warn)"/>
+        <circle cx="130.4" cy="178.7" r="3" fill="var(--warn)"/>
+        <circle cx="149.4" cy="386.8" r="9" fill="var(--metal)"/>
+        <text x="78" y="52" fill="var(--warn)">cam 120</text>
+        <text x="20" y="130" fill="var(--warn)">pushrod 398</text>
+        <text x="160" y="100" fill="var(--ink)">thigh 350</text>
+        <text x="160" y="170" fill="var(--ink)">knee</text>
+                <text x="110" y="270" fill="var(--ink)">shin 500</text>
+        <text x="100" y="415" fill="var(--muted)">toe (ankle locked)</text>
+        <text x="24" y="60" fill="var(--muted)" font-size="9">cam motor</text>
+        <text x="172" y="60" fill="var(--muted)" font-size="9">thigh motor</text>
+        <line x1="57.4" y1="72" x2="152.4" y2="72" stroke="var(--muted)" stroke-dasharray="3 3"/>
+        <text x="86" y="84" fill="var(--muted)" font-size="9">250 mm</text>
+
+        <!-- divider -->
+        <line x1="300" y1="10" x2="300" y2="430" stroke="var(--line)"/>
+
+        <!-- panel B: proposed -->
+        <text x="320" y="16" fill="var(--muted)">B · PROPOSED (same leg, belt 1:1)</text>
+        <rect x="372" y="22" width="90" height="16" fill="var(--part)" stroke="var(--line)"/>
+        <circle cx="452.4" cy="30" r="21" fill="var(--surface)" stroke="var(--metal)" stroke-width="2"/>
+        <circle cx="452.4" cy="30" r="14" fill="none" stroke="var(--metal)" stroke-width="2" stroke-dasharray="4 3"/>
+        <!-- belt -->
+        <line x1="433" y1="30" x2="433" y2="163" stroke="var(--belt)" stroke-width="3"/>
+        <line x1="471.8" y1="30" x2="471.8" y2="163" stroke="var(--belt)" stroke-width="3"/>
+        <path d="M433 30 A19.4 19.4 0 0 1 471.8 30" fill="none" stroke="var(--belt)" stroke-width="3"/>
+        <path d="M433 163 A19.4 19.4 0 0 0 471.8 163" fill="none" stroke="var(--belt)" stroke-width="3"/>
+        <circle cx="452.4" cy="163" r="19.4" fill="none" stroke="var(--metal)" stroke-width="1.5"/>
+        <line x1="452.4" y1="30" x2="452.4" y2="163" stroke="var(--ink)" stroke-width="7" stroke-linecap="round" opacity=".85"/>
+        <circle cx="478" cy="100" r="5" fill="var(--surface)" stroke="var(--belt)" stroke-width="2"/>
+        <polyline points="452.4,163 349.8,322.9 449.4,386.8" fill="none" stroke="var(--ink)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="452.4" cy="163" r="4" fill="var(--surface)" stroke="var(--ink)" stroke-width="2"/>
+        <circle cx="449.4" cy="386.8" r="9" fill="var(--metal)"/>
+        <text x="486" y="34" fill="var(--muted)" font-size="9">thigh + knee motors</text>
+        <text x="486" y="45" fill="var(--muted)" font-size="9">coaxial on hip axis</text>
+        <text x="488" y="104" fill="var(--belt)">fixed idler</text>
+        <text x="488" y="140" fill="var(--belt)">8MGT-21 belt</text>
+        <text x="480" y="170" fill="var(--ink)">knee sprocket</text>
+        <text x="480" y="182" fill="var(--muted)" font-size="9">PD 101.9 mm</text>
+        <text x="410" y="270" fill="var(--ink)">shin 500</text>
+        <text x="330" y="415" fill="var(--muted)">knee encoder at the knee</text>
+        <text x="330" y="428" fill="var(--muted)">soft stops on knee side</text>
+      </g>
+    </svg>
+  </div>
+  <p class="caption">Left leg in the sagittal plane at the plant's rest pose. The positions of the joints, cam and pushrod come from <code>walk_mit/model/dash01.xml</code>. Motor circles and the idler are schematic: the AKE90-8 axial length and diameter are not in the repo.</p>
+
+  <div class="two">
+    <div class="panel">
+      <h3>What the belt fixes</h3>
+      <ul class="plain">
+        <li>The ratio is constant. Today it runs from 0.27 to 8.4 across the workspace (5th–95th percentile), and it collapses at the singularities Aebi flags in §3.5.</li>
+        <li>The knee's range of motion is set by collisions, not by linkage assembly. Today the measured safe (cam, thigh) band covers only 9–11 % of its bounding box (Morand §3.4.1).</li>
+        <li>Knee torque at stance is ×2.1 higher for the same motor, because the ratio goes from 0.47 to 1.</li>
+        <li>The coupling between motors and joints becomes linear, <span class="mono">q_knee = φ_knee − θ_thigh</span>, which is trivial to model and control.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>What it does not fix, or makes worse</h3>
+      <ul class="plain">
+        <li>Leg inertia barely changes. Both sagittal motors already sit on the body; the belt swaps cam + pushrod (137 g) for a knee sprocket and belt (≈ 200–300 g, estimate).</li>
+        <li>Knee speed drops ×2.1 at stance. It is capped at the motor's 22 rad/s at 1:1.</li>
+        <li>Stacking the motors widens the hip. Hip roll already saturates in the RL torque budget.</li>
+        <li>Chassis pitch inertia goes down, and Aebi §5.3 already calls it "potentially too small".</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="loads">
+  <div class="secnum">03 · LOADS</div>
+  <h2>What the belt has to carry</h2>
+  <p>A quasi-direct-drive motor saturates at its current limit, so the belt torque cannot exceed the motor peak plus the torque that decelerates the rotor. That sets the design value at the measured <b>144.5 N·m</b> (Morand, Table 3.1), plus transients.</p>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>Case</th><th>Knee torque</th><th>Basis</th></tr></thead>
+      <tbody>
+        <tr><td>Standing, gravity only</td><td class="num">36–41 N·m peak</td><td>RL budget, cam motor, static regime (<code>results/torque_budget_m5_stiff.txt</code>)</td></tr>
+        <tr><td>Walking, ≈ 1–1.2 BW</td><td class="num">≈ 5–45 N·m</td><td>Vertical ground force × knee lever arm of 30–300 mm, body 15.14 kg (<code>calc/lever.py</code>)</td></tr>
+        <tr><td>Running, 2.5–3.5 BW</td><td class="num">≈ 15–150 N·m</td><td>Same geometry. The upper end saturates the motor.</td></tr>
+        <tr><td>RL running gait (sim)</td><td class="num">RMS 46–54 · P95 94–100 · peak 126–144.5</td><td>Cam motor through the 4-bar. The peak is saturated.</td></tr>
+        <tr><td>Rigid knee stop hit at 20 rad/s in 5 ms</td><td class="num">+86 N·m</td><td>Reflected rotor 0.0216 kg·m² × 4000 rad/s², on top of drive torque</td></tr>
+        <tr><td>Same, but the stop is on the motor side</td><td class="num">≈ +440 N·m</td><td>Shin + foot 0.111 kg·m² about the knee (plant). Do not do this.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="belt">
+  <div class="secnum">04 · BELT CHARACTERISTICS</div>
+  <h2>Which belt: sizing at 1:1 for 144.5 N·m</h2>
+  <p>Catalogue torque is taken at the lowest tabulated speed, 88 rpm. Gates ratings are continuous-duty, long-life values. BRECO says to check the peak torque at <i>n</i> = 0, the start-up case, which is exactly a robot knee at push-off.</p>
+
+  <div class="diagram" role="img" aria-label="Bar chart of peak torque divided by rated torque for seven belt options; the recommended 8MGT-21 with 40 grooves sits at 0.64.">
+    <svg viewBox="0 0 600 290" xmlns="http://www.w3.org/2000/svg">
+      <g font-size="11">
+        <text x="0" y="14" fill="var(--muted)">PEAK ÷ RATED TORQUE (lower = more margin)</text>
+        <!-- grid -->
+        <g stroke="var(--line)">
+          <line x1="190" y1="28" x2="190" y2="250"/>
+          <line x1="256.7" y1="28" x2="256.7" y2="250" stroke-dasharray="2 3"/>
+          <line x1="323.3" y1="28" x2="323.3" y2="250" stroke-dasharray="2 3"/>
+          <line x1="390" y1="28" x2="390" y2="250" stroke-dasharray="2 3"/>
+          <line x1="456.7" y1="28" x2="456.7" y2="250" stroke-dasharray="2 3"/>
+        </g>
+        <line x1="523.3" y1="28" x2="523.3" y2="254" stroke="var(--bad)" stroke-width="1.5"/>
+        <text x="596" y="22" text-anchor="end" fill="var(--bad)">1.0 = at rating</text>
+        <!-- bars: x0=190, 333.3 px per unit -->
+        <g>
+          <text x="0" y="50" fill="var(--ink)">8MGT-12 · 45 gr</text>
+          <rect x="190" y="38" width="323.3" height="18" fill="var(--bad)" opacity=".75"/>
+                    <text x="508" y="51" text-anchor="end" fill="var(--surface)">0.97</text>
+
+          <text x="0" y="80" fill="var(--ink)">8MGT-21 · 30 gr</text>
+          <rect x="190" y="68" width="306.7" height="18" fill="var(--bad)" opacity=".75"/>
+          <text x="491" y="81" text-anchor="end" fill="var(--surface)">0.92</text>
+
+          <text x="0" y="110" fill="var(--ink)">AT10-32 steel · 32 T</text>
+          <rect x="190" y="98" width="283.3" height="18" fill="var(--warn)" opacity=".85"/>
+          <text x="468" y="111" text-anchor="end" fill="var(--surface)">0.85</text>
+
+          <text x="0" y="140" fill="var(--ink)" font-weight="500">8MGT-21 · 40 gr ★</text>
+          <rect x="190" y="128" width="213.3" height="18" fill="var(--accent)"/>
+          <text x="398" y="141" text-anchor="end" fill="var(--surface)">0.64</text>
+
+          <text x="0" y="170" fill="var(--ink)">8MGT-36 · 30 gr</text>
+          <rect x="190" y="158" width="176.7" height="18" fill="var(--good)" opacity=".8"/>
+          <text x="361" y="171" text-anchor="end" fill="var(--surface)">0.53</text>
+
+          <text x="0" y="200" fill="var(--ink)">8MGT-36 · 40 gr</text>
+          <rect x="190" y="188" width="123.3" height="18" fill="var(--good)" opacity=".8"/>
+          <text x="308" y="201" text-anchor="end" fill="var(--surface)">0.37</text>
+
+          <text x="0" y="230" fill="var(--ink)">14MGT-20 · 28 gr</text>
+          <rect x="190" y="218" width="103.3" height="18" fill="var(--good)" opacity=".8"/>
+          <text x="288" y="231" text-anchor="end" fill="var(--surface)">0.31</text>
+        </g>
+        <g fill="var(--muted)" text-anchor="middle">
+          <text x="190" y="268">0</text><text x="256.7" y="268">0.2</text><text x="323.3" y="268">0.4</text><text x="390" y="268">0.6</text><text x="456.7" y="268">0.8</text><text x="523.3" y="268">1.0</text>
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <div class="tbl">
+    <table>
+      <thead><tr><th>Belt</th><th>Sprockets (PD)</th><th>Rated @ 88 rpm</th><th>Pull at 144.5 N·m</th><th>Peak / rated</th><th>Call</th></tr></thead>
+      <tbody>
+        <tr><td>Gates 8MGT-12</td><td class="num">45 gr (114.6 mm)</td><td class="num">150 N·m</td><td class="num">2.52 kN</td><td class="num">0.97</td><td><span class="tag no">no margin</span></td></tr>
+        <tr><td>Gates 8MGT-21</td><td class="num">30 gr (76.4 mm)</td><td class="num">158 N·m</td><td class="num">3.78 kN</td><td class="num">0.92</td><td><span class="tag no">too tight</span></td></tr>
+        <tr class="rec"><td><b>Gates 8MGT-21</b></td><td class="num">40 gr (101.9 mm)</td><td class="num">227 N·m</td><td class="num">2.84 kN</td><td class="num">0.64</td><td><span class="tag ok">baseline</span></td></tr>
+        <tr><td>Gates 8MGT-36</td><td class="num">30 gr (76.4 mm)</td><td class="num">271 N·m</td><td class="num">3.78 kN</td><td class="num">0.53</td><td><span class="tag ok">smaller pulley</span></td></tr>
+        <tr><td>Gates 8MGT-36</td><td class="num">40 gr (101.9 mm)</td><td class="num">390 N·m</td><td class="num">2.84 kN</td><td class="num">0.37</td><td><span class="tag mid">heavier</span></td></tr>
+        <tr><td>Gates 14MGT-20</td><td class="num">28 gr (124.8 mm)</td><td class="num">463 N·m</td><td class="num">2.32 kN</td><td class="num">0.31</td><td><span class="tag mid">oversized</span></td></tr>
+        <tr><td>BRECOFLEX AT10, 32 mm steel</td><td class="num">32 T (101.9 mm)</td><td class="num">171 N·m tooth shear</td><td class="num">2.84 + 1.42 kN pretension = 4.26 of 4.75 kN allowed</td><td class="num">0.85</td><td><span class="tag mid">heavier, tensile near limit</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">Torque = rated hp × 745.7 / (88 × 2π/60), from the Gates Poly Chain GT Carbon manual rating tables (8 mm pitch pp. 46–53, 14 mm pitch pp. 54–63). BRECOFLEX AT10: specific tooth shear 87.5 N/cm per tooth at 0 rpm, 12 teeth in mesh counted at most, allowable tensile force 4750 N for 32 mm steel cord.</p>
+
+  <h3>Recommended baseline</h3>
+  <dl class="spec">
+    <dt>Belt</dt><dd>Gates Poly Chain GT Carbon, 8MGT pitch, 21 mm wide. Go to 36 mm if the bench shows the ratchet margin is short.</dd>
+    <dt>Sprockets</dt><dd>40 grooves, PD 101.9 mm, 1:1, aluminium, one flanged. Keep ≥ 6 teeth in mesh and ≥ 60° wrap on each loaded sprocket (Gates §14). At 1:1 with 180° wrap, 20 teeth are in mesh.</dd>
+    <dt>Length</dt><dd>8MGT-1000 (125 T) gives a centre distance of 340 mm; 8MGT-1040 (130 T) gives 360 mm. Choose it together with the thigh length, which Aebi leaves open for gen 2.</dd>
+    <dt>Mass</dt><dd>≈ 0.10 kg for a 21 mm × 1.04 m loop. Derived from Gates' 4.7 g/m unit weight, read as per mm of width; confirm with the datasheet.</dd>
+    <dt>Pretension</dt><dd>Start at 0.7–1.5 kN per span. BRECO's rule for two-shaft drives with 60–150 belt teeth is ½ of the effective pull, about 1.4 kN. Gates' Formula 14 assumes rated speed and gives only ≈ 0.2 kN near stall, so it cannot be used here. Set the final value on the bench.</dd>
+    <dt>Tensioner</dt><dd>A fixed idler, set by eccentric or slotted axis. Mini Cheetah uses set-screw rollers because "there is reversing tension on the belt" (Katz 2019).</dd>
+    <dt>Ratio</dt><dd>Keep the sprockets swappable. Belt pull = τ<sub>motor</sub> / r<sub>hip sprocket</sub>, so a larger hip sprocket lowers belt tension and knee torque and raises knee speed. Sweep the ratio from 0.7 to 1.4 in Morand's envelope tool rather than fixing 1:1.</dd>
+  </dl>
+</section>
+
+<section id="stiffness">
+  <div class="secnum">05 · STIFFNESS</div>
+  <h2>Wind-up and the shin mode</h2>
+  <p>Gates does not publish the tensile modulus of the carbon cord <span class="nd">NOT DOCUMENTED</span>. As a proxy I used BRECO AT10 steel cord: C<sub>spec</sub> = 1.37·10⁶ N for 32 mm, and about 0.9·10⁶ N was taken for 21 mm. Span 350 mm, sprocket radius 50.9 mm, shin + foot inertia about the knee 0.111 kg·m² (plant).</p>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>Case</th><th>k<sub>θ</sub></th><th>Knee wind-up at 144.5 N·m</th><th>At toe (0.59 m)</th><th>Shin mode</th></tr></thead>
+      <tbody>
+        <tr><td>21 mm, one span taut</td><td class="num">≈ 6.7·10³ N·m/rad</td><td class="num">1.2°</td><td class="num">13 mm</td><td class="num">≈ 39 Hz</td></tr>
+        <tr><td>21 mm, both spans taut</td><td class="num">≈ 13·10³ N·m/rad</td><td class="num">0.6°</td><td class="num">6 mm</td><td class="num">≈ 55 Hz</td></tr>
+        <tr><td>32 mm, both spans taut</td><td class="num">≈ 20·10³ N·m/rad</td><td class="num">0.4°</td><td class="num">4 mm</td><td class="num">≈ 68 Hz</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>These figures count the cord only. Tooth deflection adds compliance, and Gates calls it "the most difficult to quantify". Read them as upper bounds on stiffness, uncertain by about 2×. Even so, the belt is about 30–100× stiffer than the position loop used in simulation (kp = 200 N·m/rad). The 40–70 Hz shin mode is non-collocated with the motor encoder, which is a second reason for a knee encoder.</p>
+</section>
+
+<section id="watch">
+  <div class="secnum">06 · WHAT TO WATCH</div>
+  <h2>Failure modes and design traps</h2>
+  <div class="watch">
+    <div class="w hi"><div class="sev">high · ratcheting</div><h3>Tooth jump</h3><p>The main failure mode. It comes from low pretension or a flexible frame. Gates warns that jumping creates large instantaneous shaft-separation forces. The belt then acts as a destructive slip clutch in a fall.</p></div>
+    <div class="w hi"><div class="sev">high · structure</div><h3>Permanent 1.5–3 kN preload</h3><p>The thigh carries the belt pretension as a column, and the knee and hip carry it radially. Use metal or CFRP tube and rolling bearings. The current iglidur J journal bearings (Aebi §4.2) and PETG/PC-CF prints (Aebi §5.1) are not adequate.</p></div>
+    <div class="w hi"><div class="sev">high · sensing</div><h3>Knee absolute encoder</h3><p>After a skip, the motor encoder reports a wrong knee angle. Measure at the joint, and compare it with the motor side to detect skips and wind-up.</p></div>
+    <div class="w md"><div class="sev">medium · stops</div><h3>Soft stops on the knee side</h3><p>Stopping the rotor through the belt costs about 86 N·m. Stopping the shin with a motor-side stop costs about 440 N·m. Use elastomer stops at the knee, and put software limits before them.</p></div>
+    <div class="w md"><div class="sev">medium · geometry</div><h3>Hip width and hip roll</h3><p>Two AKE90-8 motors stacked coaxially push the leg outward. Hip roll already saturates in simulation (hip_roll_R at 100 % peak, 9.7 % of the time saturated). Check this before committing.</p></div>
+    <div class="w md"><div class="sev">medium · speed</div><h3>Knee speed ceiling</h3><p>At 1:1 the knee is capped at 22 rad/s; the current 4-bar gives about 46 rad/s at stance. The RL gait already exceeded joint speed ×2 in simulation (Morand §5.4). Pick the ratio in a velocity-limited simulation.</p></div>
+    <div class="w md"><div class="sev">medium · alignment</div><h3>Twist and wobble</h3><p>Keep the sprockets coplanar and flange one of them. A thigh that twists under load (Aebi §5.3 reports torsion on l5) walks the belt off.</p></div>
+    <div class="w lo"><div class="sev">low · environment</div><h3>Grit</h3><p>Debris in the grooves wears the teeth. Enclose the belt inside the thigh.</p></div>
+    <div class="w lo"><div class="sev">low · dynamics</div><h3>Body inertia</h3><p>Moving the 1.4 kg knee motor from 250 mm behind the thigh axis onto it lowers chassis pitch inertia, which Aebi already reports as low.</p></div>
+  </div>
+</section>
+
+<section id="gaits">
+  <div class="secnum">07 · WILL IT SURVIVE?</div>
+  <h2>Walking, running, and beyond</h2>
+  <div class="two">
+    <div class="panel"><div class="k" style="color:var(--good)">Walking: yes</div><p>Knee demand is about 5–45 N·m, which is 20 % or less of the baseline belt rating. The belt is not a concern here.</p></div>
+    <div class="panel"><div class="k" style="color:var(--accent)">Running to about 6 m/s: yes, if the conditions are met</div><p>The belt sees what the motor gives, up to 144.5 N·m, which is 64 % of the catalogue rating. At research duty (about 10⁴–10⁵ load cycles), fatigue is unlikely to be the limit. Ratcheting and the structure are the risks. The motor, not the belt, sets the speed ceiling (Morand §3.6).</p></div>
+    <div class="panel"><div class="k" style="color:var(--warn)">Bigger motors: scale it</div><p>Capacity grows with width and sprocket diameter (36 mm, then 14MGT). The limit then moves to shaft loads and the mass of the structure that carries them.</p></div>
+  </div>
+</section>
+
+<section id="precedent">
+  <div class="secnum">08 · PRECEDENTS AND ALTERNATIVES</div>
+  <h2>Who already does this</h2>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>Robot / option</th><th>Knee transmission</th><th>What it tells us</th></tr></thead>
+      <tbody>
+        <tr><td>MIT Mini Cheetah</td><td>Shoulder-mounted motor → Gates 5MGT-535-09, 9 mm, 18:28, set-screw rollers</td><td>The same architecture as proposed. Katz reports "no belt-skipping or breaking problems". Belt pull ≈ 132 N/mm, assuming a ≈ 17 N·m actuator peak (general knowledge, not verified here).</td></tr>
+        <tr><td>ODRI Solo</td><td>Two-stage AT3 belt, 9:1, inside the actuator</td><td>Belts do work in jumping robots, but at a much smaller torque scale.</td></tr>
+        <tr><td>IIT, ROBIO 2023</td><td>Timing belt in a legged robot</td><td>Transmission error under high load is significant and was modelled and compensated from pretension and torque (abstract only read).</td></tr>
+        <tr><td>Stoch-3</td><td>Roller chain, 11:15 sprockets</td><td>A chain as an alternative. The authors chose it because belt tensioners add friction, and they cite belt slippage reported on Solo.</td></tr>
+        <tr><td>Keep the 4-bar</td><td>Optimised geometry</td><td>Morand §6.2.2 ranks this as the cheapest lever. The ratio stays pose-dependent and the range of motion stays restricted.</td></tr>
+        <tr><td>Cable / capstan</td><td>Dyneema or steel loop</td><td>No teeth to jump and zero backlash; needs a cable termination design. Not researched in this pass.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="next">
+  <div class="secnum">09 · NEXT STEPS</div>
+  <h2>Validation before any redesign commitment</h2>
+  <ol class="conds">
+    <li><b>Bench ratchet test.</b> Lock the knee sprocket and ramp motor torque to 144.5 N·m at three pretension levels. Record the jump torque, and the wind-up between the motor encoder and the knee encoder.</li>
+    <li><b>Stiffness and backlash.</b> Run a hysteresis loop at ±144.5 N·m. This gives k<sub>θ</sub> and backlash, and replaces the proxy modulus.</li>
+    <li><b>Drop rig.</b> Drop one leg 10³ times with a knee encoder fitted, and count skips.</li>
+    <li><b>Simulation.</b> Add a belt variant of <code>dash01.xml</code>: a tendon or joint coupling plus a series spring, with motor velocity limits enforced. Then sweep the ratio.</li>
+  </ol>
+  <div class="note"><b>NOT DOCUMENTED, to measure or ask:</b> the Poly Chain Carbon tensile modulus and tooth stiffness (Gates Product Application, or bench test 2); ratchet torque vs pretension for 8MGT-21 at a 350 mm centre distance (bench test 1); the AKE90-8 axial length (CubeMars drawing); the real knee-speed demand (velocity-limited simulation); the Cheetah 3 knee transmission (not verified).</div>
+</section>
+
+<section id="sources">
+  <div class="secnum">10 · SOURCES</div>
+  <ul class="src">
+    <li>Morand 2026, MSc thesis, DASH-01 RL and plant: Table 3.1, §3.3, §3.4.1, §3.6–3.6.2, §5.4, §6.1–6.2 (not published).</li>
+    <li>Aebi 2026, MSc thesis, DASH-01 mechanical design: §2.3.6, §3.3, Table 3.1, §3.5, §4.2, §5.1, §5.3 (not published).</li>
+    <li>Plant <a href="https://github.com/nathmo/running_robot/blob/f4d2cae/walk_mit/model/dash01.xml"><code>walk_mit/model/dash01.xml</code></a> and <a href="https://github.com/nathmo/running_robot/blob/f4d2cae/results/torque_budget_m5_stiff.txt"><code>results/torque_budget_m5_stiff.txt</code></a>, in <code>nathmo/running_robot</code>. Calculations: <a href="calc/"><code>calc/</code></a>.</li>
+    <li>Gates, Poly Chain GT Carbon Drive Design Manual: <a href="https://assets.ctfassets.net/qp8rp917jhxs/2rHNW8hhHVX9qrFbHsm2Nl/0df495fda9d7da349682a0d752309a85/Gates_PolyChainGTCarbon_manual_5_12.pdf">assets.ctfassets.net/…/Gates_PolyChainGTCarbon_manual_5_12.pdf</a></li>
+    <li>BRECO / BRECOFLEX timing belt catalogue: <a href="https://whm.net/wp-content/uploads/2023/09/breco-brecoflex-timing-belts_en_whm.pdf">whm.net/…/breco-brecoflex-timing-belts_en_whm.pdf</a></li>
+    <li>B. Katz, "Building all the robots" (2019): <a href="https://build-its-inprogress.blogspot.com/2019/11/building-all-robots.html">build-its-inprogress.blogspot.com/2019/11/building-all-robots.html</a></li>
+    <li>B. Katz, "Mini Cheetah at ICRA" (2019): <a href="https://build-its-inprogress.blogspot.com/2019/06/mini-cheetah-at-icra.html">build-its-inprogress.blogspot.com/2019/06/mini-cheetah-at-icra.html</a></li>
+    <li>Grimminger et al., open torque-controlled modular robot (Solo): <a href="https://arxiv.org/pdf/1910.00093">arxiv.org/pdf/1910.00093</a></li>
+    <li>Stoch-3, chain-driven sandwich-legged quadruped: <a href="https://arxiv.org/html/2503.14255">arxiv.org/html/2503.14255</a></li>
+    <li>Jiang, Zhang, Tsagarakis, Transmission error of timing belts in legged robots, ROBIO 2023: <a href="https://ieeexplore.ieee.org/document/10354989/">ieeexplore.ieee.org/document/10354989</a></li>
+  </ul>
+</section>
+
+<footer>Everything here is a paper design. Figures marked ≈ are estimates with the stated basis. The thesis and plant disagree on the pushrod length (389 vs 398 mm) and the shin anchor (68.5 vs 71.1 mm); the plant values are used because the RL was trained on them.</footer>
+</div>
+
+</body></html>
