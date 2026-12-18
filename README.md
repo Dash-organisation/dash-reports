@@ -34,6 +34,8 @@ Start from [`report/README.md`](report/README.md) for Léo-Paul's reports. His d
 
 | Folder | Contents |
 | --- | --- |
+| [`research/`](research/README.md) | design studies of the semester: blade foot, knee belt, Achilles rod and xshape leg. Each one starts with its decision |
+| [`journal/`](journal/2026-autumn_semester-journal.md) | week-by-week journal of the autumn 2026 semester (in French) |
 | `docs/experiments/` | experiment records, one folder per run: configuration, metrics, status, source manifest |
 | `docs/report-archive/` | Léo-Paul's write-ups per series, semester summary and work log |
 | `RLframework/results/` | results read by the galleries |
@@ -43,7 +45,7 @@ This is a plain git repo, **without LFS**. No file is larger than 25 MB. We will
 
 ## What is not published
 
-The theses, the midterm presentations and Léo-Paul's `report/presentations/midterm-2026-10-29/` folder are not in this repo. The `report/scripts/*midterm*` scripts and `update_final_challenges.py` read that folder, so they do not work without it.
+The theses, the documents collected for the studies in `research/`, the midterm presentations and Léo-Paul's `report/presentations/midterm-2026-10-29/` folder are not in this repo. The `report/scripts/*midterm*` scripts and `update_final_challenges.py` read that folder, so they do not work without it.
 
 ## License
 

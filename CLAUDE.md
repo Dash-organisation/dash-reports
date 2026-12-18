@@ -10,6 +10,9 @@ Write docs and commit messages in English.
 - `docs/experiments/`: experiment records, one folder per run.
 - `docs/report-archive/`: write-ups per series, semester summary, work log.
 - `RLframework/results/`: results read by the galleries.
+- `research/<study>/`: design studies (blade foot, knee belt, Achilles rod and xshape leg), index in `research/README.md`.
+  The French texts are kept as written, with an English banner on top: update the banner, not the text.
+- `journal/2026-autumn_semester-journal.md`: week-by-week journal of the semester (French). The report is the reference for results.
 - `sim2real-logs/<date>_<topic>/`: raw black box data of the hardware runs (`.bbseg`, `.bbdump`, CSV, NPZ) and `ANALYSE.md` files (French).
 
 ## Rules
@@ -21,7 +24,8 @@ Write docs and commit messages in English.
 - Ask before removing any file: this is often the only copy.
 - Existing experiment records are evidence. Add a new record instead of changing the numbers of an old one.
 - No Git LFS. Keep every file under 25 MB; GitHub refuses files over 100 MB.
-- Theses, midterm presentations and `report/presentations/` are not published: never add them.
+- Theses, midterm presentations and `report/presentations/` are not published: never add them. The same goes for
+  third-party documents (papers, data sheets, web pages): give their address, as in `research/blade-foot/sota/SOURCES.md`.
 
 ## Workflow
 
