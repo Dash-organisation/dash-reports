@@ -245,5 +245,5 @@ J'ai mesuré, sur les maillages CAD de l'export, la distance entre l'axe de la t
 
 - Thèse Morand, §3.1 et tableau 3.1 : masses pesées, couples moteurs, cheville bloquée par un tube carbone de 40 g.
 - [`EXPORT_assembly-v36_closed.xml`](https://github.com/Dash-organisation/dash-cad/blob/main/models/v2-standing-f36/EXPORT_assembly-v36_closed.xml) : géométrie et limites articulaires.
-- `RunningRobot/meshes/FemurLeft.stl` (ancienne CAO, archive [`legacy-cad`](https://github.com/Dash-organisation/dash-cad/blob/main/archive/legacy-cad/README.md)) et `EXPORT_achilles_left-v7_1.stl` : trou A et section du tube.
+- `RunningRobot/meshes/FemurLeft.stl` (ancienne CAO, non publiée) et `EXPORT_achilles_left-v7_1.stl` : trou A et section du tube.
 - [`leg2d/README.md`](https://github.com/nathmo/running_robot/blob/f4d2cae/leg2d/README.md) (workspace mesuré) et [`walk_mit/env.py`](https://github.com/nathmo/running_robot/blob/f4d2cae/walk_mit/env.py) (cheville « rigid ») : `nathmo/running_robot`.

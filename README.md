@@ -22,11 +22,11 @@ Open the `.html` files from a local clone, in the browser. The entries link to `
 | WALK-01 | [videos](report/walk01-videos.html), [CPU previews](report/walk01-cpu-previews.html), [diagnostics](report/walk01-diagnostics.html) | [SPEED-01, WALK-01](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/rl/EXPERIMENTS.md#speed-01-walk-01) |
 | CLEARANCE-01/02 | [01](report/clearance01-videos.html), [02](report/clearance02-videos.html) | [CLEARANCE-01/02](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/rl/EXPERIMENTS.md#clearance-0102) |
 | STAND-03 | [`report/standing03-videos.html`](report/standing03-videos.html) | [STAND-03](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/rl/EXPERIMENTS.md#stand-03) |
-| STAND-04 (deployed policy) | [`report/standing04-videos.html`](report/standing04-videos.html) | [STAND-04](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/rl/EXPERIMENTS.md#stand-04) |
+| STAND-04 (first policy on the robot, November) | [`report/standing04-videos.html`](report/standing04-videos.html) | [STAND-04](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/rl/EXPERIMENTS.md#stand-04) |
 | QUIET-01v2 | [`report/quiet01v2-videos.html`](report/quiet01v2-videos.html) | [QUIET-01 v1, v2](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/rl/EXPERIMENTS.md#quiet-01-v1-v2) |
 | QUIET-PUSH-01 | [`report/quiet-push01-videos.html`](report/quiet-push01-videos.html) | [QUIET-PUSH-01](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/rl/EXPERIMENTS.md#quiet-push-01) |
 
-STAND-06, STAND-07 and STAND-08 have no gallery. Their records are in [`docs/experiments/`](docs/experiments/) and their figures in [`report/figures/semester-2026/`](report/figures/semester-2026/).
+STAND-06, STAND-07 and STAND-08 have no gallery. STAND-08 is the policy that stood on the robot in December ([state of the robot tests](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/sim2real/README.md)). Their records are in [`docs/experiments/`](docs/experiments/) and their figures in [`report/figures/semester-2026/`](report/figures/semester-2026/).
 
 Start from [`report/README.md`](report/README.md) for Léo-Paul's reports. His detailed write-ups and the work log are in [`docs/report-archive/`](docs/report-archive/).
 

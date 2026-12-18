@@ -429,7 +429,7 @@ after 28 min 51 s and 1,048,576 PPO steps. The 262,144-step keeper achieved
 gate. Paired STOP-03 diagnostics identified angular motion as the blocking
 quietness criterion in surviving final-policy failures. Final STOP-04 repeated
 evaluations differ and include a walking-retention failure; retain the selected
-keeper. See [full outcome and limitations](stop04-experiment-report.md#completed-outcome---12-october-2026).
+keeper. See [full outcome and limitations](stop04-experiment-report.md).
 Moving STOP remains unvalidated; no next-stage job was submitted in this check.
 
 2026-10-12: user approved the [STOP-04 diagnostic and preservation pilot](stop04-experiment-report.md).

@@ -124,4 +124,4 @@ for the exported rest pose. Its minimum clearance is −8.56° in
 `workspace_full_default.npz` and −12.00° in `workspace_web_august.npz`,
 against the required +1.00°. Tim should confirm the active Pi workspace and
 joint calibration with the robot in LIMP before the supported handover
-trial. [Robot merge and validation checklist](../../../README.md#8-contributing)
+trial. [Robot merge and validation checklist](https://github.com/Dash-organisation/dash-sim2real/blob/main/README.md#8-contributing)

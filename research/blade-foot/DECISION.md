@@ -100,7 +100,7 @@ pari.**
 | 1 matin | **Mesurer μ** au plan incliné, 3 surfaces | **μ ≥ 0.7** → pass. μ < 0.7 → le moment de contact n'est pas exploitable, le NO-GO se durcit définitivement | R2 |
 | 1 aprem | Lancer `proto/grf_cop_probe.py` (non publié) sur `imp_m3_long` | écart-type relatif de r·sin β **< 0.25** sur la fenêtre F ≥ 0.5·F_pic → pass | R1 |
 | 2 matin | **Benchmark de coût de contact** (diff 5, ~25 lignes, 1 min) | surcoût de `mj_step` **< ×1.5** → pass | R5 |
-| 2 aprem | Mesurer **r** et l'assiette réelle du Foot sur l'ancienne CAO ([`legacy-cad`](https://github.com/Dash-organisation/dash-cad/blob/main/archive/legacy-cad/README.md)) | ferme C-RED-001 et C-ORCH-001 par la mesure au lieu de la trigonométrie | — |
+| 2 aprem | Mesurer **r** et l'assiette réelle du Foot sur l'ancienne CAO (non publiée) | ferme C-RED-001 et C-ORCH-001 par la mesure au lieu de la trigonométrie | — |
 | 3 | Calculer la **charge de chute**, refaire le dimensionnement à EI = 8–100 N·m² | dit si le budget de 40 g est tenable **du tout** | R3 |
 
 **Règle d'arrêt, posée avant de commencer : si R1 ou R2 échoue, le NO-GO est définitif et la
@@ -140,7 +140,7 @@ besoin d'être tenu**, puisque rien n'est commandé.
 | # | quoi | à qui / comment | pourquoi c'est bloquant |
 |---|---|---|---|
 | 1 | **μ du pied**, mesuré | plan incliné, une après-midi | paramètre dominant de toute la thèse lame (R2) |
-| 2 | assiette réelle du Foot sous charge, et **r ≈ 65 mm** | ancienne CAO ([`legacy-cad`](https://github.com/Dash-organisation/dash-cad/blob/main/archive/legacy-cad/README.md)) | ferme C-RED-001 et C-ORCH-001 par la mesure |
+| 2 | assiette réelle du Foot sous charge, et **r ≈ 65 mm** | ancienne CAO (non publiée) | ferme C-RED-001 et C-ORCH-001 par la mesure |
 | 3 | `memory/hardware-speed-ceiling.md` | **N. Morand** | seule source du « 9× » et du « 0.93 m/s/kg », les deux non dérivés (C-ORCH-005) |
 | 4 | dimensions et référence du **tube carbone** de 40 g | **N. Morand** | c'est la pièce que la lame remplace, et la baseline de masse (Q-002) |
 | 5 | capteurs d'impact au pied : installés ou seulement envisagés ? | inspection + **M. Aebi** | C-ORCH-002, détermine si l'observabilité part de zéro (Q-005) |
