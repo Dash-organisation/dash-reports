@@ -8,6 +8,8 @@ The `report/`, `docs/experiments/` and `RLframework/results/` paths are the same
 
 Some of the scripts in `report/scripts/` replay policies or record videos, so they import `BalanceRL/` or `RLframework/` and expect the code next to `report/`. To run one again, check out the tag `stand08-training-2026-12-13` of `dash-sim2real`, which holds both. The tools in `dash-sim2real` that write reports or records write into this repo, in a clone next to theirs (`../dash-reports`, or the folder given by `DASH_REPORTS_DIR`).
 
+To add the results of a new training series, follow [Continuing the training work](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/howto/continue_training.md) in `dash-sim2real`.
+
 ## Galleries by series
 
 Open the `.html` files from a local clone, in the browser. The entries link to `dash-sim2real/docs/rl/EXPERIMENTS.md`.
