@@ -1,3 +1,6 @@
 .DS_Store
 __pycache__/
 *.pyc
+# output of the scripts in research/
+research/**/*.pkl
+research/**/*.npy
