@@ -50,6 +50,6 @@ Reports on SCITAS:
 - `RLframework/runs/dash_stop04_rehearsal_s0/MULTISEED.md`: source/keeper tests at seeds 4102, 5102, 6102.
 - `RLframework/logs/stop04-rehearsal-3215784.out`: batch log.
 
-See [protocol and change log](../../stop04-experiment-report.md). Results above are
+See [protocol and change log](../../report-archive/data/notes/stop04-experiment-report.md). Results above are
 downloaded measurements, not submission-time expectations. Status retrieval is on demand to minimize
 Codex usage; the batch generates its own artifacts without an assistant session.

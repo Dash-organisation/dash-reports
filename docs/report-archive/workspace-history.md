@@ -95,7 +95,7 @@ shows fixed quiet/+X-push trials; V2's pushed trial falls at 6.50 s. PNG/PDF/SVG
 plots, raw logs, selected checkpoints, trajectories and provenance are under
 `report/`. No new training launched.
 
-**New direction, 9 November:** [three-model planted-standing reward/curriculum](../three-model-standing-plan.md)
+**New direction, 9 November:** [three-model planted-standing reward/curriculum](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/three-model-standing-plan.md)
 for V1, V2 and the new X-shape CAD. Identical reward weights; planted feet first,
 recovery steps later. [Read-only audit](../../report/data/standing03/model-audit.json),
 [provisional new mass transfer](../../report/data/standing03/mass-transfer-draft.csv).
@@ -113,25 +113,25 @@ despite archived evaluation 12/12; trial 0 is shown and all outcomes retained.
 Upper-height criterion and reliable startup remain unresolved.
 
 **CLEARANCE-02 completed, checked 2 November:** [outcome](../experiments/clearance02_20261027_v2/STATUS.md)
-and [experiment report](../clearance02-experiment-report.md). Job 3232851
+and [experiment report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/clearance02-experiment-report.md). Job 3232851
 finished 200.01M additional steps in 11h08m. Final mean lift 15.82/18.20 mm at
 1.50 m/s, 12/12 full-duration trials; peak heights still exceed the upper target,
 so no checkpoint fully qualifies. Best unqualified candidate is at 132.71M.
 No new replay or video generated during this check.
 
-**Final presentation, latest revision:** [mechanical challenges update](../../report/presentations/midterm-2026-10-29/DASH01_controller_midterm_final_mechanical_update.pptx).
+**Final presentation, latest revision:** mechanical challenges update (not published).
 Slides 14/15 focus on Tim's hardware findings, unmodeled effects and the repair/model/test sequence;
-[speaker notes](../../report/presentations/midterm-2026-10-29/speaker-notes_updated.md) updated.
+speaker notes (not published) updated.
 
-**Selected midterm presentation:** [PowerPoint](../../report/presentations/midterm-2026-10-29/DASH01_controller_midterm_speaker_notes_updated.pptx)
-and [updated speaker notes](../../report/presentations/midterm-2026-10-29/speaker-notes_updated.md).
+**Selected midterm presentation:** PowerPoint (not published)
+and updated speaker notes (not published).
 Illustrated state-of-the-art slide 4 retained; notes and footer numbers follow
 the 22-slide order (19 main + three hidden backups), about 9m40 planned speaking.
 
-**Latest midterm deck:** [two state-of-the-art alternatives](../../report/presentations/midterm-2026-10-29/DASH01_controller_midterm_state_of_art_options.pptx)
+**Latest midterm deck:** two state-of-the-art alternatives (not published)
 at slides 4/5; choose either the illustrated research overview or Nathann's
 thesis-based design comparison. Existing stopping/walking clips remain embedded.
-[Notes and sources](../../report/presentations/midterm-2026-10-29/state-of-art-notes.md).
+Notes and sources (not published).
 
 **Learning curves and step-budget evidence:** [analysis and presentation wording](learning-curves.md),
 [slide-ready overview](../../report/figures/learning_curves_overview.png),
@@ -141,13 +141,13 @@ episode duration, nominal evaluation and curriculum plots. Includes source hashe
 and CSV tables. Periodic `alive_frac` means no physical fall; it can include
 early symmetry terminations and is not a full-duration survival measure.
 
-**Controller midterm presentation — Tim’s template:** [PowerPoint](../../report/presentations/midterm-2026-10-29/DASH01_controller_midterm_Tim_template.pptx),
-[PDF preview](../../report/presentations/midterm-2026-10-29/DASH01_controller_midterm_Tim_template.pdf),
-[speaker notes and sources](../../report/presentations/midterm-2026-10-29/README.md).
+**Controller midterm presentation — Tim’s template:** PowerPoint (not published),
+PDF preview (not published),
+speaker notes and sources (not published).
 18 main slides (~9m35, including outline/dividers/closing), embedded videos, three hidden backups;
 architecture, experiments, demo and early treadmill/sim-to-real roadmap.
 
-**CLEARANCE-02:** [200M-step run from the flat-feet baseline](../clearance02-experiment-report.md),
+**CLEARANCE-02:** [200M-step run from the flat-feet baseline](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/clearance02-experiment-report.md),
 [submission status](../experiments/clearance02_20261026_v1/STATUS.md).
 At 1.50 m/s: 10 mm minimum scheduled mid-swing height, bonus capped at 25 mm,
 explicit excess-height cost above 25 mm. Symmetry, flat support and slip retained.
@@ -155,12 +155,12 @@ First attempt timed out in startup; [retry job 3232851](../experiments/clearance
 was submitted with bounded GPU checks and startup stage logging.
 
 **CLEARANCE-01 completed:** [videos and foot-clearance graphs](../../report/clearance01-videos.html),
-[experiment report](../clearance01-experiment-report.md).
+[experiment report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/clearance01-experiment-report.md).
 50.01M additional steps in 3h30m. Mean airborne lift **23.62/20.91 mm** left/right;
 12/12 nominal trials survive. Mid-swing coverage **57%/71%** remains below the
 80% criterion, so the policy is not fully qualified.
 
-[Project summary and session handoff](../../PROJECT_CONTEXT.md).
+[Project summary and session handoff](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/PROJECT_CONTEXT.md).
 
 **Swing clearance baseline, focus 1.50 m/s:** [mean and peak foot lift during swing](flatfeet-clearance.md),
 with left/right peak distributions, time traces and CSV data for both checkpoints.
@@ -168,10 +168,10 @@ Typical whole-foot peaks are below 10 mm; the existing clearance bonus begins at
 
 **Flat-feet symmetry v1 - completed 200M steps:** [videos and graphs](../../report/flatfeet-videos.html). Best checkpoint: 28/28 full-duration trials, 0.049 m/s tracking error.
 
-**Experiment:** [reward changes and 200M run contract](../flatfeet-symmetry-v1.md),
+**Experiment:** [reward changes and 200M run contract](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/flatfeet-symmetry-v1.md),
 [submission record](../experiments/dash01_flatfeet_symmetry_v1/STATUS.md).
 
-**WALK-01:** [fresh 200M-step walking reproduction](../walk01-experiment-report.md)
+**WALK-01:** [fresh 200M-step walking reproduction](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/walk01-experiment-report.md)
 using Nathann's joystick reward/curricula, STOP disabled, and the newly supplied
 CAD-v2 homing pose. [Status](../experiments/walk01_20261019_v1/STATUS.md).
 Completed in 13h29m, 200.01M steps. Best 169.57M checkpoint: 28/28 survival,
@@ -186,12 +186,12 @@ at three commands; direct CAD-v2 swap and two simple mapping probes fall within
 **New direction — speed-first discovery:** branch `dash-01-v2-speed-discovery`.
 [Nathann's reward and branch audit](nathann-speed-reward-audit.md) identifies the
 existing `dash_sprint` objective and the limitations of the older 3.06 m/s result.
-[Implementation plan](../speed-discovery-plan.md). GAIT-01–11 remain archived
-on `dash-01-v2` at `c035774`. [SPEED-01](../speed01-experiment-report.md)
+[Implementation plan](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/speed-discovery-plan.md). GAIT-01–11 remain archived
+on `dash-01-v2` at `c035774`. [SPEED-01](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/speed01-experiment-report.md)
 implements the first fresh five-hour experiment; see its
 [status](../experiments/speed01_20261019_v1/STATUS.md).
 
-**GAIT-11:** [fresh continuous alternating walking](../gait11-experiment-report.md)
+**GAIT-11:** [fresh continuous alternating walking](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait11-experiment-report.md)
 at 0.15 m/s, eight-hour allocation without a step cap. Expected-foot commands
 replace implicit sequencing; no mandatory pause between steps. Retains bilateral
 quality rewards and gradually earned sliding penalties.
@@ -201,7 +201,7 @@ Completed: 65.65M steps in 7h52m. Final training-speed survival 12/12, but
 [Watch six candidate/final replays](../../report/gait11-videos.html) with two camera angles
 and slow motion; includes 0.10/0.15/0.20 m/s and the observed failures.
 
-**GAIT-10, job 3223224:** [last 15M-step continuation](../gait10-experiment-report.md)
+**GAIT-10, job 3223224:** [last 15M-step continuation](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait10-experiment-report.md)
 from GAIT-09 final, with 10× repeated-step event cost and a continuous extra-lift
 cost. Includes timing/progress corrections and an explicit decision to switch to
 a fresh policy if sustained walking-quality progress fails.
@@ -210,7 +210,7 @@ a fresh policy if sustained walking-quality progress fails.
 and worse symmetry. Progress criterion failed; next branch is a fresh policy
 with an explicit sequential stepping objective.
 
-**GAIT-09, job 3222597:** [32M-step micro-step correction run](../gait09-experiment-report.md)
+**GAIT-09, job 3222597:** [32M-step micro-step correction run](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait09-experiment-report.md)
 submitted on 18 October 2026 from the GAIT-08 best candidate at 0.25 m/s.
 Incomplete/repeated swing costs, bounded partial-progress credit and consistent
 stance timing/history. [Current status](../experiments/gait09_20261018_v1/STATUS.md):
@@ -220,13 +220,13 @@ No evaluated policy qualified as a clean gait.
 Watch the [GAIT-09 candidate/final videos](../../report/gait09-videos.html), with two camera
 angles, colored feet and slow-motion controls. Both fresh replays survive 25 s.
 
-**18 October 2026:** [GAIT-08 micro-step reward audit](../gait08-reward-audit.md)
+**18 October 2026:** [GAIT-08 micro-step reward audit](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait08-reward-audit.md)
 identifies incomplete-step sequencing gaps, repeatable partial-progress rewards,
 and cadence/stance timing conflicts. Includes reproducible reward-unit checks;
 no training changes made.
 
-**GAIT-08, job 3222272:** [30M-step continuation](../gait08-experiment-report.md)
-from GAIT-07 at 0.25 m/s, with the [next-foot rule](../next-foot-reward.md)
+**GAIT-08, job 3222272:** [30M-step continuation](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait08-experiment-report.md)
+from GAIT-07 at 0.25 m/s, with the [next-foot rule](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/next-foot-reward.md)
 enabled and full drag strength retained. Completed in 3h21m54s: at 0.25 m/s,
 12/12 final trials survived, with approximately 10 valid steps per foot and much
 less slip. No trial fully qualified: cycle timing/length symmetry and right-foot
@@ -234,7 +234,7 @@ clear-time fraction remain insufficient. Best diagnostic candidate: 25.17M steps
 Watch the [GAIT-08 candidate/final comparison](../../report/gait08-videos.html): both fresh
 0.25 m/s replays survive 25 seconds and make 10 valid steps per foot after five seconds.
 
-**17 October 2026:** [GAIT-07](../gait07-experiment-report.md), job **3222141**,
+**17 October 2026:** [GAIT-07](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait07-experiment-report.md), job **3222141**,
 continues GAIT-06 at 0.25 m/s with a separate gradual penalty for actual foot-floor
 sliding in every horizontal direction. Its movement gate does not require valid
 steps. Existing bilateral rewards remain. Cleaner stepping comes first; varying
@@ -244,7 +244,7 @@ commands and small pushes are later stages. Completed 15M additional steps in
 Open the [GAIT-07 video comparison](../../report/gait07-videos.html), including all three speeds
 and the preceding GAIT-06 video. The 0.25 m/s replay records 0 left / 11 right steps.
 
-**16 October 2026:** [GAIT-06](../gait06-experiment-report.md), job **3221307**,
+**16 October 2026:** [GAIT-06](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait06-experiment-report.md), job **3221307**,
 trained a fresh 0.25 m/s policy with cold-start PPO settings and bilateral/drag
 shaping gated by sustained forward movement. Completed 15M steps in 1h28m23s:
 8/12 final trials survived at 0.25 m/s, but 0/12 qualified and only one valid step
@@ -255,29 +255,29 @@ colored feet. The 0.25 m/s replay survives 25 seconds but records no valid steps
 **New model, 14 October 2026:** [DASH-01 v2 CAD and mass-property audit](cad-v2-import.md)
 documents the supplied CAD, corrected inertials, 1 kg torso allowance, mass
 comparison figures and integration assumptions. The
-[GAIT-01 experiment report](../gait01-experiment-report.md) records the new
+[GAIT-01 experiment report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait01-experiment-report.md) records the new
 walking pilot, the failed fixed-target standing check and its diagnosis.
-The [GAIT-02 report](../gait02-experiment-report.md) records the longer
+The [GAIT-02 report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait02-experiment-report.md) records the longer
 30M-step continuation, checkpoint selection and schedule changes.
 Watch the [best policy at a 0.35 m/s target](../../report/videos/gait02_best_0.35mps.mp4),
-or see [all three gait replay clips](../gait02-experiment-report.md#video-replay--15-october-2026).
+or see [all three gait replay clips](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait02-experiment-report.md#video-replay--15-october-2026).
 These show learned locomotion, but right-foot dragging means the gait is not accepted.
-The [GAIT-03 report](../gait03-experiment-report.md) records the approved
+The [GAIT-03 report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait03-experiment-report.md) records the approved
 bilateral stepping rewards and gait-quality checks, submitted as job **3219917**.
 It completed 5M steps: all 12 final trials survived, but none passed gait criteria;
 the right foot still made no valid steps. The bilateral walking problem remains open.
-The [GAIT-04 report](../gait04-experiment-report.md) documents stronger
+The [GAIT-04 report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait04-experiment-report.md) documents stronger
 swing-contact penalties and incremental bilateral progress rewards. Job **3220118**
 completed 15M additional steps. At 14.68M, all 12 trials survived and made 5-8
 right steps each; final survival regressed to 8/12. No evaluation passed all gait criteria.
 Watch the [GAIT-04 video comparison](../../report/gait04-videos.html): the saved 14.22M policy
 and final policy, with two camera angles and colored feet.
-The [GAIT-05 report](../gait05-experiment-report.md) documents fresh training
+The [GAIT-05 report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait05-experiment-report.md) documents fresh training
 at 0.25 m/s with unchanged GAIT-04 rewards, three-speed evaluation and complete
 evaluated-checkpoint retention. Job **3220364** completed 15M steps in 1h24m56s;
 no trial survived at any evaluated speed throughout training. Fresh training did
 not establish stable walking.
-The [early-fall diagnosis](../gait05-early-fall-diagnosis.md) shows loss of
+The [early-fall diagnosis](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait05-early-fall-diagnosis.md) shows loss of
 support after an initial step and identifies concerns with the fresh-training
 setup. It includes a [0.25 m/s fall replay](../../report/videos/gait05_fall_0.25mps.mp4).
 The current scope is walking; a known homing pose and separate standing work
@@ -347,9 +347,9 @@ Latest completed results: [STOP-06 comparison](data/stop06_20261012_v1/STATUS.md
 The gallery figures cover the earlier experiments; STOP-06 plots accompany its
 downloaded run records.
 
-Raw source records: [STOP-01 log](../stop-training-report.md),
-[STOP-02 log](../stop02-experiment-report.md),
-[STOP-03 log](../stop03-experiment-report.md).
+Raw source records: [STOP-01 log](data/notes/stop-training-report.md),
+[STOP-02 log](data/notes/stop02-experiment-report.md),
+[STOP-03 log](data/notes/stop03-experiment-report.md).
 
 ## Report video storage
 

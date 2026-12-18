@@ -42,9 +42,9 @@ The original STAND-08 figures use the quiet-pose deadline as a termination rule.
 
 | Figure | Content | Report use | Source |
 | --- | --- | --- | --- |
-| [hardware/mit-bench-spectra.png](../../../../report/figures/semester-2026/hardware/mit-bench-spectra.png) | Bench spectra for different current-loop gain settings | Diagnosis | docs/sim2real/Logs/DASH01_banc_courant_2026-11-30/fig_spectres_gains.png |
-| [hardware/stand06-r3-frames.jpg](../../../../report/figures/semester-2026/hardware/stand06-r3-frames.jpg) | Camera frames from the forward-left R3 fall | Hardware results | `a6b6e11` `docs/sim2real/Logs/DASH01_runs_2026-12-06/frames_R3_chute.jpg` |
-| [hardware/set-ref-interface.png](../../../../report/figures/semester-2026/hardware/set-ref-interface.png) | Set ref interface after reference restoration | Deployment appendix | `a6b6e11` `docs/sim2real/Logs/DASH01_setref_2026-12-06/ui_apres_setref_verif_directions.png` |
+| [hardware/mit-bench-spectra.png](../../../../report/figures/semester-2026/hardware/mit-bench-spectra.png) | Bench spectra for different current-loop gain settings | Diagnosis | docs/sim2real/logs/2026-11-30_current-loop-bench/fig_spectres_gains.png |
+| [hardware/stand06-r3-frames.jpg](../../../../report/figures/semester-2026/hardware/stand06-r3-frames.jpg) | Camera frames from the forward-left R3 fall | Hardware results | `a6b6e11` `docs/sim2real/logs/2026-12-06_runs/frames_R3_chute.jpg` |
+| [hardware/set-ref-interface.png](../../../../report/figures/semester-2026/hardware/set-ref-interface.png) | Set ref interface after reference restoration | Deployment appendix | `a6b6e11` `docs/sim2real/logs/2026-12-06_setref/ui_apres_setref_verif_directions.png` |
 | [hardware/stand06-hardware-runs.pdf](../../../../report/figures/semester-2026/hardware/stand06-hardware-runs.pdf) | Five recorded December standing attempts with pitch, left-thigh Kp and tracking error | Hardware results | `report/scripts/build_semester_figures.py` |
 
 ## Figure provenance

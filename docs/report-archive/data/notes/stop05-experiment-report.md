@@ -78,5 +78,5 @@ qualifying approach (or trial zero if none qualify). Save recording results and
 selection metadata because a separately compiled replay can differ from selection.
 
 Submission and measured outcomes will be recorded in
-[the dated status file](../../../../report/data/notes/experiments/stop05_20261012_v1/STATUS.md).
+[the dated status file](../../../experiments/stop05_20261012_v1/STATUS.md).
 No moving-stop improvement is claimed before those results are available.

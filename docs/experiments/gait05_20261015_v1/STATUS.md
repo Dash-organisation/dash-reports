@@ -31,6 +31,6 @@ Log: `RLframework/logs/cad-v2-gait05-3220364.out`.
 Run: `RLframework/runs/cad_v2_gait05_s0`.
 Allocation: one GPU, 10 CPUs, 90 GB RAM, four-hour cap.
 
-See the [experiment report](../../gait05-experiment-report.md) and
+See the [experiment report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait05-experiment-report.md) and
 [source manifest](source-manifest.json). This file is a dated observation, not a
 live dashboard. The completed result is an unsuccessful walking-learning experiment.

@@ -53,6 +53,6 @@ No second job or automatic training continuation has been scheduled.
 ssh -i C:/Users/LeoPaul/.ssh/dash_scitas_training_ed25519 -o IdentitiesOnly=yes rizkalla@izar.hpc.epfl.ch 'squeue -j 3224989'
 ```
 
-[Experiment contract](../../walk01-experiment-report.md) ·
+[Experiment contract](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/walk01-experiment-report.md) ·
 [Homing audit](../../../report/data/homing01/audit.json) ·
 [Pose preview](../../../report/data/homing01/pose.png)

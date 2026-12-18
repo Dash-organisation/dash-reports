@@ -79,7 +79,7 @@ fraction 0.054%. The changed compiled computation can produce different physical
 trajectories; these are two nominal probes, not proof of perfect robustness.
 Both establish that the model/action interface can represent a quiet stance.
 
-[Nominal stance video](../../../../report/data/RLframework/results/stop02_checks/stance_feasibility.mp4)
+[Nominal stance video](../../../../RLframework/results/stop02_checks/stance_feasibility.mp4)
 uses the first recording and labels it as a fixed-action feasibility probe.
 The corrected validation job completed normally in 16 min 38 s (exit 0:0).
 All unchanged-policy comparisons still scored 0/32 successful holds. The original
@@ -123,7 +123,7 @@ The final-policy command-only comparison increased median time from STOP to
 termination from 0.98 s (abrupt) to 3.83 s (ramp), counting trials that reached
 STOP. Both still failed all 32 holds. This is improved survival during the
 transition, not evidence that the robot has learned to stand. The representative
-[ramp video](../../../../report/data/RLframework/results/stop02_checks/final_ramp_1mps.mp4) shows the
+[ramp video](../../../../RLframework/results/stop02_checks/final_ramp_1mps.mp4) shows the
 reference decreasing during BRAKE, followed by tipping during HOLD.
 
 Refresh the pilot's measured report and CSVs on demand:
@@ -174,7 +174,7 @@ next investigation, not an implemented change or an additional training launch.
 The longest-surviving recorded moving approach in the STOP-01B final-policy ramp
 diagnostic is trial 23: requested 2 m/s, STOP at 3.65 s, ramp duration 5.151 s,
 termination at 9.99 s (6.34 s after STOP). It never achieves a quiet hold.
-The [full half-speed video](../../../../report/data/RLframework/results/stop02_checks/longest_upright_stop_trial23.mp4)
+The [full half-speed video](../../../../RLframework/results/stop02_checks/longest_upright_stop_trial23.mp4)
 is selected by survival duration, not stopping success; longer braking duration
 contributes to that survival time. All stopping trials still fail.
 

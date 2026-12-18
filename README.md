@@ -37,7 +37,7 @@ Start from [`report/README.md`](report/README.md) for Léo-Paul's reports. His d
 | `docs/experiments/` | experiment records, one folder per run: configuration, metrics, status, source manifest |
 | `docs/report-archive/` | Léo-Paul's write-ups per series, semester summary and work log |
 | `RLframework/results/` | results read by the galleries |
-| `sim2real-logs/` | raw robot data: black box and runs 3 to 9 (2026-11-17 to 11-20), plan C benches, motor benches of 2026-11-25 and 11-30, black box of the 2026-12-16 runs. The analyses (in French) are in `dash-sim2real/docs/sim2real/`, with English summaries in its `README.md` |
+| `sim2real-logs/` | raw robot data: black box and runs 3 to 9 (2026-11-17 to 11-20), plan C benches, motor benches of 2026-11-25 and 11-30, three videos of the simulated robot (2026-11-30), black box of the 2026-12-16 runs. Folders are named `<date>_<topic>`, like the ones in `dash-sim2real/docs/sim2real/logs/`, which hold the analyses (in French, with English summaries in the journals) |
 
 This is a plain git repo, **without LFS**. No file is larger than 25 MB. We will move to LFS if the repo grows past 2 to 3 GB.
 

@@ -18,7 +18,7 @@ Rebuild figures/gallery with `python report/scripts/build_gait11_assets.py`.
 [final](../../report/videos/gait09_final_0.25mps.mp4).
 Both nominal 0.25 m/s replays last 25 seconds without falling, seed 1000.
 Two simultaneous views; anatomical left foot blue, right orange. Extra incomplete
-attempts persist. See the [experiment report](../gait09-experiment-report.md)
+attempts persist. See the [experiment report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait09-experiment-report.md)
 for trial metrics and provenance. These are walking-policy clips, not stopping demos.
 
 All videos are existing simulation recordings. No STOP-03 replay is available
@@ -157,7 +157,7 @@ fall at 2.25 s, ending at the torso-height termination before auto-reset.
 Companion clips at 0.20/0.35 m/s end at 1.22/1.51 s. Left foot blue, right orange,
 two simultaneous views, 1x speed. `figures/gait05_learning_diagnosis.{png,svg,pdf}`
 plots training survival, reward-floor frequency and shaping/exploration schedules.
-See the [diagnosis](../gait05-early-fall-diagnosis.md) for uncertainty and provenance.
+See the [diagnosis](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait05-early-fall-diagnosis.md) for uncertainty and provenance.
 
 ### GAIT-06 final-policy videos
 
@@ -198,7 +198,7 @@ frame order and playback speed. Full-quality originals remain locally in
 Historical replay manifests still describe their original bytes; do not rewrite
 those manifests to match a later display encoding.
 
-[Midterm presentation](../../report/presentations/midterm-2026-10-29/README.md): the current
+Midterm presentation (not published): the current
 Tim-template PPTX/PDF, embedded-clip assets, notes and provenance are versioned.
 The superseded first draft, Office lock file and regenerable previews stay local.
 Install report tooling using `pip install -r report/requirements.txt`.

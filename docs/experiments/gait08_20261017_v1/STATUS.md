@@ -26,7 +26,7 @@ No further training launched.
 - Opposite-foot sequence rule enabled; full drag penalty retained from step zero.
 - Local tests: 77 passed, seven JAX-dependent skips. Remote focused suite: 39
   passed. GPU benchmark precedes training.
-- [Experiment report](../../gait08-experiment-report.md),
+- [Experiment report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait08-experiment-report.md),
   [source manifest](source-manifest.json), [archive hash](bundle.json).
 
 Remote root: `/home/rizkalla/running_robot/experiments/gait08_20261017_v1`

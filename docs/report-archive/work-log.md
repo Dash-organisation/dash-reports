@@ -351,7 +351,7 @@ notes. Roadmap retains the original startup → START/speed control → STOP/5 s
 sequence and prioritizes treadmill testing at the next available prepared test
 session. Simulation results, known replay failure and unreviewed CLEARANCE-02
 submission are explicitly distinguished. No training monitoring performed.
-[Deck, PDF, notes and provenance](../../report/presentations/midterm-2026-10-29/README.md).
+Deck, PDF, notes and provenance (not published).
 
 2026-10-26: user authorized CLEARANCE-02, 200M additional steps starting again
 from **flat-feet v1 best 184.32M**, not the higher-lift CLEARANCE-01 checkpoint.
@@ -361,7 +361,7 @@ excess-height cost above 25 mm because bonus saturation alone did not prevent
 1.50 m/s, inherited plant difficulty and warm-start normalization/noise settings.
 Preserve normal swing-edge ramps and fluid motion. Candidate selection balances
 low and excessive lift; evaluate minimum coverage, mean, maximum and time above
-cap with truthful 10 mm metric labels. See [contract](../clearance02-experiment-report.md).
+cap with truthful 10 mm metric labels. See [contract](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/clearance02-experiment-report.md).
 Frozen archive SHA256 `5e21b61f32c72127378d0632b44e88fb0f718d8a2bc2a5fd7ddca567e7ce945a`.
 Local: 24 tests passed; 3 evaluator tests deferred to SCITAS JAX. GPU smoke and
 baseline survival/reward gates run within the allocation before real training.
@@ -396,7 +396,7 @@ for scheduled-swing whole-foot height below a 20 mm target, with takeoff/landing
 ramps, and a separate bonus from 20 to 30 mm. Kept parent plant difficulty and
 added clearance-aware candidate checkpointing. 23 tests pass locally and on
 SCITAS. GPU smoke and baseline reward-budget gates precede long training in-job.
-[Contract](../clearance01-experiment-report.md),
+[Contract](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/clearance01-experiment-report.md),
 [submission receipt](../experiments/clearance01_20261025_v1/STATUS.md).
 No continuous Codex monitoring after submission.
 
@@ -417,7 +417,7 @@ The user's next interest is gradually increasing foot lift; no reward change or
 new training job has been made for this data request.
 
 2026-10-25: reviewed the local experiment records and wrote
-[`PROJECT_CONTEXT.md`](../../PROJECT_CONTEXT.md) as the current summary and session
+[`PROJECT_CONTEXT.md`](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/PROJECT_CONTEXT.md) as the current summary and session
 handoff. Updated README/architecture descriptions to reflect supplied homing,
 completed flat-feet training and the remaining contact-history blind spot.
 No new training, remote status query, commit or push was performed for this update.
@@ -440,14 +440,14 @@ L/R cycles after startup but does not terminate: short contact interruptions
 can leave paired history stale while resetting the planted-leg timer. Final
 0.75 m/s is 77/68; final 1.5 m/s ends through symmetry termination.
 Six clips retain all trial outcomes.
-[Gallery](../../report/flatfeet-videos.html), [report](../flatfeet-symmetry-v1.md).
+[Gallery](../../report/flatfeet-videos.html), [report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/flatfeet-symmetry-v1.md).
 No new training launched.
 
 2026-10-20 (client date): implemented the user's focused flat-foot adaptation: actual
 toe/heel support and contact-point slip, completed-cycle symmetry, delayed persistent
 termination, and mid-stance-only flat-support cost. Fresh 200M run prepared with
 16 passing local tests and a mandatory in-allocation GPU smoke gate.
-[Exact contract](../flatfeet-symmetry-v1.md);
+[Exact contract](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/flatfeet-symmetry-v1.md);
 [submission record](../experiments/dash01_flatfeet_symmetry_v1/STATUS.md).
 Stop after submission; do not monitor training.
 
@@ -463,7 +463,7 @@ The queue cleared early: MJX replay 3226290 completed in 4m27s, exit 0.
 All six MJX trials survive 25 seconds; the main gallery now uses these recorded
 training-simulator motions. CPU previews remain separately labelled.
 No training changes. [Video gallery](../../report/walk01-videos.html),
-[results and limitations](../walk01-experiment-report.md).
+[results and limitations](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/walk01-experiment-report.md).
 
 WALK-01 submitted as SCITAS job **3224989**; initial state **PENDING (Priority)**.
 Frozen 84-file source snapshot, 200M-step target, 24-hour ceiling, no STOP.
@@ -475,7 +475,7 @@ of Nathann's joystick recipe without STOP practice. Imported the supplied homing
 assembly as a pose in the calibrated CAD-v2 plant, preserving corrected masses
 and rigid links. Meshes match, pose fit is sub-micrometre, and five-second nominal
 PD hold passes. Documented action-envelope, height, rigid-loop randomization and
-GPU batching adaptations. [Experiment contract](../walk01-experiment-report.md).
+GPU batching adaptations. [Experiment contract](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/walk01-experiment-report.md).
 
 2026-10-19: tested the user's original-policy transfer proposal. Verified original
 joystick bundle and original XML match fetched upstream Git blobs. Recorded paired
@@ -507,7 +507,7 @@ list, actual contact-point slip and a 150-point fall cost versus a 100-point
 discounted worst-living bound. Added first-episode survival-first speed selection,
 physical diagnostics, budget probes and regression tests. Archived GAIT-09 is
 used only as a moving reward-budget probe, never training initialization.
-[Experiment details](../speed01-experiment-report.md).
+[Experiment details](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/speed01-experiment-report.md).
 
 2026-10-19: user rejected the GAIT-11 videos and changed direction to fresh
 maximum-speed discovery. Committed the existing CAD-v2/GAIT-01–11 campaign on
@@ -518,7 +518,7 @@ JSON records with source hashes. The review distinguishes clipped speed income,
 alive bonus, gait shaping and physical-model assumptions. No reward code was
 changed and no new job launched during this review.
 [Source audit](nathann-speed-reward-audit.md) and
-[new plan](../speed-discovery-plan.md).
+[new plan](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/speed-discovery-plan.md).
 
 2026-10-19: GAIT-11 job 3223293 completed in 7h51m56s, 65,650,688 steps.
 Final 0.15 m/s survival 12/12, incomplete attempts 24.44%, with repeated right
@@ -539,7 +539,7 @@ touchdown permits the next swing immediately, without a stop or settling dwell.
 Eight-hour allocation includes setup/evaluation and a ten-minute final-save
 reserve, with no environment-step limit. Four new contact-derived actor commands
 require a future hardware estimator/runtime update. See
-[design](../gait11-experiment-report.md) and
+[design](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait11-experiment-report.md) and
 [status](../experiments/gait11_20261019_v1/STATUS.md).
 
 2026-10-14: set aside the gait-search proposal at the user's request. Cleaned up
@@ -560,7 +560,7 @@ retained. Automatic replay clips therefore show the source policies, not the
 final trained policies. See [completed outcome](data/stop06_20261012_v1/STATUS.md).
 
 2026-10-12: STOP-05 stopped at 262,144 steps after retention regressions, with no
-successful moving stops. User approved [STOP-06](../stop06-experiment-report.md):
+successful moving stops. User approved [STOP-06](data/notes/stop06-experiment-report.md):
 matched longer learning with timed versus feedback HOLD, bounded settling and
 automatic timing diagnostics. See [status](../experiments/stop06_20261012_v1/STATUS.md).
 Array **3216469**: timed arm running and feedback arm queued at 19:50 Zurich;
@@ -578,7 +578,7 @@ These new experiments are not represented by the older gallery figures/videos.
 | 12 October, STOP-05, job 3216384 | Low-speed moving-stop pilot with rehearsal and preservation guards | Stopped by retention guard at 262,144 steps; 0/32 moving stops |
 | 12 October, STOP-06, array 3216469 | Longer timed versus feedback HOLD comparison | Both completed 5.05M steps; no successful moving stops |
 
-Latest experiment details: [STOP-06 protocol](../stop06-experiment-report.md)
+Latest experiment details: [STOP-06 protocol](data/notes/stop06-experiment-report.md)
 and [completed outcome](data/stop06_20261012_v1/STATUS.md).
 The existing figures and videos describe earlier experiments; they are not
 STOP-05 results. The report's copied code remains a historical snapshot.
@@ -590,7 +590,7 @@ the evidence and current code copied into the report.
 
 ## Next investigations, not new results
 
-12 October, approved continuation: [STOP-04](../stop04-experiment-report.md)
+12 October, approved continuation: [STOP-04](data/notes/stop04-experiment-report.md)
 automates paired checkpoint diagnosis and video recording, then a conditional
 one-million-step standing PPO pilot with continued HOLD/RUN imitation. A physical
 regression guard and three-seed final assessment are included. This supersedes the
@@ -651,7 +651,7 @@ The user requested walking first, postponing separate balance/standing work
 until a homing position is supplied. Job 3219542 submits fresh 0.2–0.5 m/s PPO
 after a CPU/MJX comparison and finite-update benchmark. No balance controller
 or standing phase was introduced. At submission it is pending priority.
-See [GAIT-01 report](../gait01-experiment-report.md) for source manifests,
+See [GAIT-01 report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait01-experiment-report.md) for source manifests,
 evidence, rewards, limits and the explicitly labeled nominal-reset video.
 
 Status check later on 14 October: job 3219542 is running, 3,588,096/5M steps.
@@ -669,7 +669,7 @@ checkpoints before loading the selected weights and exact observation statistics
 Optimizer and schedules restart; shaping/efficiency ramps extend to 30M and
 entropy scales to the larger budget. Physical model, reward terms/coefficients
 and 0.2–0.5 m/s target range remain unchanged. Homing/standing remains deferred.
-See [GAIT-02 report](../gait02-experiment-report.md) for exact provenance.
+See [GAIT-02 report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait02-experiment-report.md) for exact provenance.
 
 ### 15 October 2026 — visualize the learned gait
 
@@ -691,7 +691,7 @@ it only enforces minimum support time. Proposed bilateral swing, alternating
 step credit, cycle-level timing/length symmetry and contact-point slip penalties,
 with explicit gait acceptance checks. GAIT-02 is not accepted as walking.
 No reward edits or new training submitted. See
-[GAIT-03 proposal](../gait03-symmetry-plan.md).
+[GAIT-03 proposal](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait03-symmetry-plan.md).
 
 ### 15 October 2026 — GAIT-02 completed
 
@@ -702,7 +702,7 @@ new steps: 72/96 survived 25 s, speed error 0.123 m/s; per-command survival
 evaluation regressed to about 60%; final weights lack a final-step evaluation.
 Downloaded metrics/provenance; retained best separately. Walking-only contacts,
 robustness and hardware transfer remain unverified. No follow-up job launched.
-See [GAIT-02 results](../gait02-experiment-report.md).
+See [GAIT-02 results](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait02-experiment-report.md).
 
 Repository housekeeping: added an experiment index and explicit artifact rules.
 Raw traces, transfer archives and scratch previews stay local; useful metrics,
@@ -719,7 +719,7 @@ Warm-start GAIT-02 best; 5M additional steps at 0.35 m/s, gradual shaping ramp.
 Job **3219917** observed RUNNING on i25 at 1m31s, in GPU validation. Six new tests
 passed locally and remotely; full local suite: 48 passed, three JAX tests skipped.
 Training progress and an improved gait are not yet confirmed. No new video exists.
-See the [experiment report](../gait03-experiment-report.md) for the exact
+See the [experiment report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait03-experiment-report.md) for the exact
 changes, source hash, thresholds and next comparison.
 
 ### 15 October 2026 — GAIT-04 medium continuation submitted
@@ -733,7 +733,7 @@ an explicit missing-history cost. Physical model and gait acceptance stay unchan
 Reward shaping reaches full strength after 3M steps; periodic evaluations allow
 early/late comparison. Local validation: 52 passed, three JAX tests skipped;
 36 uploaded source hashes verified. GPU validation/results pending. See the
-[GAIT-04 report](../gait04-experiment-report.md) for coefficients and provenance.
+[GAIT-04 report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait04-experiment-report.md) for coefficients and provenance.
 
 ### GAIT-04 completion check
 
@@ -763,7 +763,7 @@ speed error 0.03574 m/s versus baseline 0.05747, but 0/12 qualified throughout
 the run. Every final trial recorded ten valid left steps and zero right steps
 after warmup. Right clear time averaged 0.217%; flight 3.42%; maximum actuated
 joint-limit overshoot averaged 0.02837 rad. The final diagnostic candidate is
-not an accepted gait. Updated the [experiment report](../gait03-experiment-report.md);
+not an accepted gait. Updated the [experiment report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait03-experiment-report.md);
 no training changes, new replay or continuation submitted during this status check.
 
 ### GAIT-04 completion check
@@ -793,7 +793,7 @@ mean first-fall time is 2.24 s after an initial stepping attempt. The GAIT-04
 control survives all paired six-second trials at the same speed. Fine-tuning
 optimizer settings, a strong early shaping ramp, reward clipping and early
 exploration decay are candidate learning obstacles, not isolated causal proofs.
-Added an [evidence report](../gait05-early-fall-diagnosis.md), learning plots,
+Added an [evidence report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait05-early-fall-diagnosis.md), learning plots,
 three short fall clips and source/checkpoint provenance. No new training launched.
 
 ### 16 October 2026 - GAIT-06 fresh walking curriculum
@@ -807,7 +807,7 @@ pause increases. Exploration follows earned progress rather than a time deadline
 Added first-episode/fall reasons and early L/R stepping metrics, plus a diagnostic
 duration tie-breaker. Local suite: 62 passed, four JAX-dependent skips; remote
 launcher performs focused tests and GPU validation. No outcome claimed yet.
-See [GAIT-06 report](../gait06-experiment-report.md) for thresholds, limitations,
+See [GAIT-06 report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait06-experiment-report.md) for thresholds, limitations,
 provenance and the comparison with GAIT-05. Walking-only scope remains unchanged.
 
 ### GAIT-06 completion check - job 3221307
@@ -847,7 +847,7 @@ ranking favors surviving bilateral progress before tracking. Retained the 4 cm
 valid-step threshold after a nominal stance-displacement sanity check. Local
 tests: 57 passed, three skipped; upload checksum verified. GPU validation and
 results pending. Both speed and initialization change, so their effects cannot
-be isolated. See the [GAIT-05 report](../gait05-experiment-report.md).
+be isolated. See the [GAIT-05 report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait05-experiment-report.md).
 
 ### 16 October 2026 ? GAIT-05 completed without stable walking
 
@@ -866,7 +866,7 @@ mean first-fall time is 2.24 s after an initial stepping attempt. The GAIT-04
 control survives all paired six-second trials at the same speed. Fine-tuning
 optimizer settings, a strong early shaping ramp, reward clipping and early
 exploration decay are candidate learning obstacles, not isolated causal proofs.
-Added an [evidence report](../gait05-early-fall-diagnosis.md), learning plots,
+Added an [evidence report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait05-early-fall-diagnosis.md), learning plots,
 three short fall clips and source/checkpoint provenance. No new training launched.
 
 ### 17 October 2026 - GAIT-07 drag refinement submitted
@@ -880,7 +880,7 @@ The smooth cost keeps increasing above 0.10 m/s slip. Valid-step thresholds and
 gait acceptance remain unchanged; new per-foot slip metrics track improvement.
 Local validation: 69 passed, five JAX-dependent skips; GPU validation precedes
 training. Speed variation and then small pushes are later, performance-dependent
-stages. See [experiment report](../gait07-experiment-report.md) for equations,
+stages. See [experiment report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait07-experiment-report.md) for equations,
 gate thresholds, checkpoint hash, validation and limitations. At the first status
 check, job RUNNING on i15; hashes verified and all 29 focused SCITAS tests passed.
 GPU benchmark underway; training results pending.
@@ -919,7 +919,7 @@ mean first-fall time is 2.24 s after an initial stepping attempt. The GAIT-04
 control survives all paired six-second trials at the same speed. Fine-tuning
 optimizer settings, a strong early shaping ramp, reward clipping and early
 exploration decay are candidate learning obstacles, not isolated causal proofs.
-Added an [evidence report](../gait05-early-fall-diagnosis.md), learning plots,
+Added an [evidence report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait05-early-fall-diagnosis.md), learning plots,
 three short fall clips and source/checkpoint provenance. No new training launched.
 
 ### Opposite-foot sequencing reward prepared
@@ -930,7 +930,7 @@ cost, stronger repeated-step cost, and dense progress credit only for the expect
 foot. Repeats cannot reset the deadline. Added per-foot diagnostics and tests.
 Focused local suite: 34 passed, three JAX-dependent skips. Existing presets stay
 opted out; no training launched and GPU validation remains pending. Details in
-[the reward note](../next-foot-reward.md).
+[the reward note](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/next-foot-reward.md).
 
 ### 17 October 2026 - GAIT-08 longer sequence-rule run submitted
 
@@ -941,7 +941,7 @@ fresh optimizer at 3e-5 to 1e-5. Enable the waiting/repeat penalties and expecte
 progress rewards. Valid-step thresholds stay unchanged. Local suite: 77 passed,
 seven JAX-dependent skips. Launcher verifies hashes, runs 39 focused tests and
 GPU benchmark before training. Six-hour allocation; roughly 3-4 hours execution
-estimated from the previous run. See [GAIT-08 report](../gait08-experiment-report.md).
+estimated from the previous run. See [GAIT-08 report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait08-experiment-report.md).
 First check: RUNNING on i12; hashes verified, all 39 focused SCITAS tests passed,
 GPU benchmark underway. No training outcome claimed yet.
 
@@ -972,7 +972,7 @@ source hashes against the training snapshot and reproduced ignored incomplete
 repeat events and renewable partial-progress rewards using the actual bilateral
 module. Identified the 1.0 s stance cap versus 1.3 s nominal stance at 0.5 Hz,
 and mixed-event symmetry bookkeeping. Saved findings and proposed corrections in
-[the audit](../gait08-reward-audit.md), with a reproduction script and JSON
+[the audit](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait08-reward-audit.md), with a reproduction script and JSON
 in `report/scripts/` and `report/tables/`. Synthetic checks establish logic, not
 the physical cause or net reward benefit of the video motion. No training or
 reward changes; next action is to correct and validate event accounting before
@@ -994,7 +994,7 @@ focused checks: 44 passed, 5 JAX checks deferred to SCITAS; compilation passed.
 Frozen 44-file archive hash verified on SCITAS; job 3222597 submitted and
 confirmed PENDING (Priority). Job includes JAX checks, finite PPO benchmark
 and full-strength inherited-policy reward/survival preflight before training.
-No new training results yet. See [experiment report](../gait09-experiment-report.md)
+No new training results yet. See [experiment report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait09-experiment-report.md)
 and [status](../experiments/gait09_20261018_v1/STATUS.md).
 
 ## GAIT-09 completion — job 3222597
@@ -1031,7 +1031,7 @@ NumPy diagnostics/decision logic and reusable packaging/Slurm workflow. Kept
 historical artifacts. Fixed replay access to optional fields for frozen old configs.
 Local checks: 52 passed, 6 JAX checks deferred; 600 transitions per GAIT-06/08/09
 matched frozen legacy state/rewards/metrics exactly. See
-[GAIT-10 report](../gait10-experiment-report.md) for acceptance and progress
+[GAIT-10 report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait10-experiment-report.md) for acceptance and progress
 criteria and [status](../experiments/gait10_20261018_v1/STATUS.md) for submission.
 
 Submitted **job 3223224**, confirmed running startup validation on i28. The

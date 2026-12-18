@@ -34,7 +34,7 @@ job log and benchmark are archived locally in this directory.
 - Remote root: `/home/rizkalla/running_robot/experiments/gait10_20261018_v1`.
 - Log under that root: `RLframework/logs/cad-v2-gait10-3223224.out`.
 - Completed training wrote `continuation_decision.json` under the run directory,
-  using the progress criteria fixed in the [report](../../gait10-experiment-report.md).
+  using the progress criteria fixed in the [report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait10-experiment-report.md).
   No fresh policy has been submitted: it is the agreed next branch if this last
   continuation fails to show sustained progress, with its new objective prepared then.
 

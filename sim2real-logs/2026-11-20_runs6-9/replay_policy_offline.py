@@ -1,10 +1,13 @@
+from pathlib import Path
 import sys, copy, numpy as np
-sys.path.insert(0, "/Users/tk/Desktop/EPFL/Projets/Dash-01/code/DASH-01/controller/deploy")
+# The folder that holds the dash-sim2real and dash-reports clones side by side.
+CODE = next(p for p in Path(__file__).resolve().parents if (p/"dash-sim2real").is_dir() and (p/"dash-reports").is_dir())
+DEPLOY = CODE/"dash-sim2real/controller/deploy"
+sys.path.insert(0, str(DEPLOY))
 from bundle import Bundle
 from controller_balance import PolicyControllerBalance
-S="/private/tmp/claude-501/-Users-tk-Desktop-EPFL-Projets-Dash-01/68a11da8-0202-40d1-b762-16524d993a28/scratchpad/"
-b=Bundle.load(S+"standing04_xshape_best.npz")
-L="/Users/tk/Desktop/EPFL/Projets/Dash-01/SimToReal/Logs/DASH01_runs6-9_2026-11-20/raw/policyrun_20260822_095556_standing04_xshape_best.npz"
+b=Bundle.load(str(DEPLOY/"bundles/standing04_xshape_best.npz"))
+L=CODE/"dash-reports/sim2real-logs/2026-11-20_runs6-9/raw/policyrun_20260822_095556_standing04_xshape_best.npz"
 d=np.load(L, allow_pickle=True)["data"].astype(float)
 pos,vel,tau,grav,gyro,tgt=d[:,1:7],d[:,7:13],d[:,13:19],d[:,31:34],d[:,34:37],d[:,37:43]
 # 1. replay

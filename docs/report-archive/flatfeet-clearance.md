@@ -5,7 +5,7 @@
 to **23.62/20.91 mm** left/right. All final trials survive, but mid-swing
 threshold coverage is still below the qualification requirement.
 [New videos and clearance graphs](../../report/clearance01-videos.html) ·
-[experiment results](../clearance01-experiment-report.md).
+[experiment results](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/clearance01-experiment-report.md).
 The original baseline measurements below are retained unchanged.
 
 25 October 2026. Baseline measurement before choosing an extra foot-lift training
@@ -108,7 +108,7 @@ adequate geometric clearance: the final 0.75 m/s trial is an example.
   duration, peak, separate toe/heel maxima and boundary-completeness flags.
 - [Signed pad-height/contact traces](../../report/data/flatfeet-clearance/clearance-traces.npz).
 - [Policy videos](../../report/flatfeet-videos.html) and
-  [original experiment report](../flatfeet-symmetry-v1.md).
+  [original experiment report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/flatfeet-symmetry-v1.md).
 
 Reproduce locally:
 

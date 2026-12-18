@@ -42,7 +42,7 @@ Archive SHA-256, verified after upload:
 `5e6d65fd5fec10f64c909e32029e541899bd21e7be8b9d96d291555e7b73640a`.
 Source file hashes: [source-manifest.json](source-manifest.json).
 
-Details: [experiment report](../../stop03-experiment-report.md).
+Details: [experiment report](../../report-archive/data/notes/stop03-experiment-report.md).
 Cluster log: `RLframework/logs/stop03-imitation-3205920.out`.
 Automatic report: `RLframework/runs/dash_stop03_imitation_s0/STOP_PROGRESS.md`.
 Imitation stage, fitting metrics and gates: same run directory, `imitation.json`.

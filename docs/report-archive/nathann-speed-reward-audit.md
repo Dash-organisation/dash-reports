@@ -51,8 +51,8 @@ and curriculum together, not just today's preset name.
 
 Evidence: [saved M3 run configuration](../../report/data/speed-discovery-reference/sprint_m3_mit_s0_config.json),
 [final curriculum](../../report/data/speed-discovery-reference/sprint_m3_mit_s0_curriculum.json),
-[`walk_mit/env.py`, `_reward`](../../sprint_runner/walk_mit/env.py), and
-[archived evaluation output](../../sprint_runner/walk_mit/monitor/eval_sprint_s0_final.txt).
+[`walk_mit/env.py`, `_reward`](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/sprint_runner/walk_mit/env.py), and
+[archived evaluation output](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/sprint_runner/walk_mit/monitor/eval_sprint_s0_final.txt).
 The requested run budget was 600M steps, despite the nested preset default of 800M.
 
 Before the finish line, its main income is:
@@ -122,7 +122,7 @@ range and speed cap are search limits, not measured robot capabilities.
 1. **The 3.06 m/s robot was not freely balancing in 3D.** Its saved `base_lock`
    fixes lateral translation, roll and yaw. Its audit reports one-legged hopping,
    approximately 80% flight and strongly asymmetric motor loading. The archived
-   torque report is in [`sprint_runner/README.md`](../../sprint_runner/README.md).
+   torque report is in [`sprint_runner/README.md`](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/sprint_runner/README.md).
 2. **That saved M3 run omitted velocity/back-EMF constraints.** `motor_vel_limit=0`
    and `motor_r_ohm=[]`. The later source changed these defaults, so merely calling
    the same preset today would not reproduce the original physical assumptions.
@@ -144,7 +144,7 @@ range and speed cap are search limits, not measured robot capabilities.
    fastest sustained feasible locomotion; it cannot promise a human-like gait.
 
 There is also a separate CMA-ES periodic-gait solver at
-[`library/library_solve.py`](../../sprint_runner/walk_mit/library/library_solve.py).
+[`library/library_solve.py`](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/sprint_runner/walk_mit/library/library_solve.py).
 Its executed cost uses target-speed error, periodicity defect, falls and envelope
 penalties; stability-multiplier penalization defaults off (`lam_bar=0`). It is
 not the PPO method that produced the saved 3.06 m/s policy and should not be
@@ -157,7 +157,7 @@ fresh weights, optimizer and observation statistics. Set aside the GAIT-01–11
 training objectives rather than inheriting GAIT-11 and switching one coefficient.
 Keep their results available as evidence, with diagnostics separate from rewards.
 
-The [new branch plan](../speed-discovery-plan.md) specifies a compact reward,
+The [new branch plan](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/speed-discovery-plan.md) specifies a compact reward,
 explicit physical limits, reward-budget checks and survival-first speed selection.
 It deliberately separates a proposal from a tested implementation: no claim is
 made here that another long run will necessarily discover satisfactory locomotion.

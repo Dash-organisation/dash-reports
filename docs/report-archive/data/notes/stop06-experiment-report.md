@@ -6,7 +6,7 @@ standing holds were 32/32 (timed) and 30/32 (feedback); final walking retention
 passed for timed and failed for feedback. Both selected keepers remain the source
 checkpoint, so automatic three-seed assessments and replay videos describe that
 source under each adapter, not the final trained policies. See the
-[completed outcome and evidence](../../../../report/data/notes/experiments/stop06_20261012_v1/STATUS.md).
+[completed outcome and evidence](../../../experiments/stop06_20261012_v1/STATUS.md).
 
 Approved 2026-10-12. Snapshot `stop06_20261012_v1`; training seed 0 for both arms.
 The user authorized a longer monitored comparison and measurement of settling time.
@@ -100,5 +100,5 @@ records its own outcome and selection rule; a failure clip is explicitly labeled
 `RLframework/runs/STOP06_COMPARISON.md` summarizes both arms as outputs arrive.
 
 Source archive and input hashes, test results, scheduler IDs and observations are
-recorded in [STATUS.md](../../../../report/data/notes/experiments/stop06_20261012_v1/STATUS.md). No success is
+recorded in [STATUS.md](../../../experiments/stop06_20261012_v1/STATUS.md). No success is
 claimed before evaluation. One training seed limits repeatability conclusions.

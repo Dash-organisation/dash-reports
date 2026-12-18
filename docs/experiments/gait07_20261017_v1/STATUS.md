@@ -21,7 +21,7 @@ targets and GAIT-06. The 0.20 m/s replay falls at 19.25 s.
 - Independent movement-gated contact-drag ramp; bilateral rewards retained.
 - Local suite: 69 passed, five JAX-dependent skips. Remote focused suite: all
   29 passed, including JAX tests. The GPU benchmark precedes training.
-- [Experiment details](../../gait07-experiment-report.md),
+- [Experiment details](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait07-experiment-report.md),
   [source manifest](source-manifest.json), [archive hash](bundle.json).
 
 Remote root: `/home/rizkalla/running_robot/experiments/gait07_20261017_v1`

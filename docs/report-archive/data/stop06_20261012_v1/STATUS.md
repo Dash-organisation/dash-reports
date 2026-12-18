@@ -57,7 +57,7 @@ Snapshot: `/home/rizkalla/running_robot_experiments/stop06_20261012_v1`.
 Runs: `RLframework/runs/dash_stop06_timed_s0` and
 `RLframework/runs/dash_stop06_feedback_s0` within that snapshot.
 Logs: `RLframework/logs/stop06-compare-3216469_0.out` and `_1.out`.
-Protocol: [STOP-06 report](../../../../report/stop06-experiment-report.md).
+Protocol: [STOP-06 report](../notes/stop06-experiment-report.md).
 
 ## Validation and provenance
 

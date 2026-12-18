@@ -12,7 +12,7 @@ MJX replay job **3226907 completed** in 4m18s. Best/final videos at 0.25, 0.75, 
 Important: best 0.75 m/s has only 1/80 valid L/R cycles after 5 s and evades
 symmetry termination through short contact bouts. Final 0.75 m/s is 77/68;
 final 1.5 m/s triggers symmetry termination. Tracking is not proof of clean gait.
-[Full report](../../flatfeet-symmetry-v1.md) and `results-summary.json` contain
+[Full report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/flatfeet-symmetry-v1.md) and `results-summary.json` contain
 comparison results, bilateral metrics and limitations. No new training launched.
 
 Source archive SHA256:

@@ -83,7 +83,7 @@ Reports refresh at evaluations and on batch exit. The original source baseline
 remains the walking-retention reference, so forgetting cannot be hidden by resetting
 the baseline after imitation. Snapshot manifests record SHA-256 hashes of inputs.
 
-See [submission and measured status](../../../../report/data/notes/experiments/stop03_20261007_v1/STATUS.md).
+See [submission and measured status](../../../experiments/stop03_20261007_v1/STATUS.md).
 Submitted to SCITAS as job **3205920**, snapshot `stop03_20261007_v1`.
 All 18 local and remote CPU tests passed before submission; uploaded archive hash
 matched. No success measurement exists at submission time; fill results from
@@ -128,7 +128,7 @@ seed and one repeated physical evaluation seed. Stopping from motion, restarting
 and hardware behavior are not yet validated. Preserve the best and post-imitation
 checkpoints for analysis; no additional run was launched during this status check.
 
-Evidence: [imitation record](../../../../report/data/notes/experiments/stop03_20261007_v1/imitation.json),
-[all physical evaluations](../../../../report/data/notes/experiments/stop03_20261007_v1/stop_evaluations.jsonl),
-[selected checkpoint metrics](../../../../report/data/notes/experiments/stop03_20261007_v1/best_stop_eval.json),
-[PPO progress](../../../../report/data/notes/experiments/stop03_20261007_v1/progress.csv).
+Evidence: [imitation record](../../../experiments/stop03_20261007_v1/imitation.json),
+[all physical evaluations](../../../experiments/stop03_20261007_v1/stop_evaluations.jsonl),
+[selected checkpoint metrics](../../../experiments/stop03_20261007_v1/best_stop_eval.json),
+[PPO progress](../../../experiments/stop03_20261007_v1/progress.csv).

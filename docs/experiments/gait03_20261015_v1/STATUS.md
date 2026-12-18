@@ -18,6 +18,6 @@ This file is a dated observation, not a live scheduler dashboard.
 Remote root: `/home/rizkalla/running_robot/experiments/gait03_20261015_v1`.
 Log: `RLframework/logs/cad-v2-gait03-3219917.out` under that root.
 
-See the [experiment report](../../gait03-experiment-report.md) for reward changes,
+See the [experiment report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait03-experiment-report.md) for reward changes,
 tests, checkpoint provenance and acceptance thresholds, and the
 [source manifest](source-manifest.json) for submitted file hashes.

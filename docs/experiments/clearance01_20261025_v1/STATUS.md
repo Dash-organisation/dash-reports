@@ -22,7 +22,7 @@ Historical preparation/submission notes follow.
 inside the allocation before training. No post-submission monitoring requested.
 
 The submission command writes its receipt to `submission.txt` here.
-[Exact reward and training contract](../../clearance01-experiment-report.md).
+[Exact reward and training contract](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/clearance01-experiment-report.md).
 
 Pre-submission: 23 tests also pass on SCITAS. Parent warm-start decoding and JAX
 reset/step shape tracing passed; fixed inherited difficulty/1.5 m/s command verified.
