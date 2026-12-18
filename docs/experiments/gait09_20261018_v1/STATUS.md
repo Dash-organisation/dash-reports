@@ -40,7 +40,7 @@ traces, per-attempt diagnostics and provenance are stored in this directory.
 - Log: `RLframework/logs/cad-v2-gait09-3222597.out` under that root; a local copy
   is retained in this directory.
 
-Changes and evaluation protocol: [experiment report](../../gait09-experiment-report.md).
+Changes and evaluation protocol: [experiment report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait09-experiment-report.md).
 Frozen source manifest and archive metadata are in this directory.
 
 ```powershell

@@ -31,6 +31,6 @@ bonus cap 25 mm, plus explicit excess-height cost above 25 mm.
 Preserve symmetry, flat support and slip. 24 h ceiling, periodic saves and
 automatic baseline/GPU gates. No repeated monitoring after submission.
 
-[Exact training/reward contract](../../clearance02-experiment-report.md).
+[Exact training/reward contract](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/clearance02-experiment-report.md).
 Submission ID: **3231747**. Saved configuration: `requested_config.json`;
 pre-submission verification: `pre-submission.json`.

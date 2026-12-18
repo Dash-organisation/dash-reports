@@ -4,7 +4,7 @@ On 1 December 2026 the simulated torso pitched −2.92° when the average sole
 pitch was level. The inclinometer on DASH-01 read 0° in the captured pose.
 The soles differed by 1.20°, so pitching the torso alone cannot bring both
 soles flat. The initial preflight paused training for review of the joint
-zeros or model geometry. [Training plan, §6](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/sim2real/DASH01_plan_config_entrainement_2026-11-30.md)
+zeros or model geometry. [Training plan, §6](https://github.com/Dash-organisation/dash-sim2real/blob/pre-cleanup-2026-12-18/docs/sim2real/DASH01_plan_config_entrainement_2026-11-30.md)
 
 | Model joint | Measured position (deg) |
 | --- | ---: |
@@ -16,7 +16,7 @@ zeros or model geometry. [Training plan, §6](https://github.com/Dash-organisati
 | `thigh_R` | −8.55 |
 
 The joint angles and inclinometer reading come from the 30 November
-hardware capture. [Robot journal, §5.16](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/sim2real/DASH01_journal_2026-11-30.md#516-la-pose-déquilibre-mesurée-et-le-modèle-nuit)
+hardware capture. [Robot journal, §5.16](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/sim2real/journal/2026-11-30_journal.md#516-la-pose-déquilibre-mesurée-et-le-modèle-nuit)
 
 | Simulated pose | Left sole pitch, torso level | Right sole pitch, torso level | Torso pitch, mean sole pitch level |
 | --- | ---: | ---: | ---: |
@@ -35,7 +35,7 @@ and linkage constraints. [Kinematic helpers](https://github.com/Dash-organisatio
 
 The journal’s roughly −10° result comes from a fixed-gain simulation that lets
 the joints settle. This check fixes them at the measured positions. The
-reported −3.6° IMU reading is a separate sensor calibration offset. [Robot journal, §§5.15–5.16](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/sim2real/DASH01_journal_2026-11-30.md#515-premier-équilibre-trouvé-au-curseur-bassin-nuit)
+reported −3.6° IMU reading is a separate sensor calibration offset. [Robot journal, §§5.15–5.16](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/sim2real/journal/2026-11-30_journal.md#515-premier-équilibre-trouvé-au-curseur-bassin-nuit)
 
 ## Simulation training target
 

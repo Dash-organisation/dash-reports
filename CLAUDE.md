@@ -10,7 +10,7 @@ Write docs and commit messages in English.
 - `docs/experiments/`: experiment records, one folder per run.
 - `docs/report-archive/`: write-ups per series, semester summary, work log.
 - `RLframework/results/`: results read by the galleries.
-- `sim2real-logs/`: raw black box data of the hardware runs (`.bbseg`, `.bbdump`, CSV, NPZ) and `ANALYSE.md` files (French).
+- `sim2real-logs/<date>_<topic>/`: raw black box data of the hardware runs (`.bbseg`, `.bbdump`, CSV, NPZ) and `ANALYSE.md` files (French).
 
 ## Rules
 

@@ -19,7 +19,7 @@ No further training submitted.
 - Fresh policy, 15M steps at 0.25 m/s; success-gated bilateral shaping.
 - Local validation: 62 passed, four JAX-dependent tests skipped.
 - Remote launch checks completed sufficiently to enter and finish training.
-- [Experiment and exact gate](../../gait06-experiment-report.md).
+- [Experiment and exact gate](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait06-experiment-report.md).
 - [Source manifest](source-manifest.json); [archive checksum](bundle.json).
 
 Remote log:

@@ -28,5 +28,5 @@ Remote root: `/home/rizkalla/running_robot/experiments/gait01_20261014_v2`.
 Source bundle: 35 files, 2.85 MB; all 34 payload hashes verified before submission.
 Downloaded evidence: `gpu-standing.json`, `benchmark.json`, `progress.csv`, `eval.csv`.
 
-See [experiment report](../../gait01-experiment-report.md) and
+See [experiment report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait01-experiment-report.md) and
 [source hashes](source-manifest.json).

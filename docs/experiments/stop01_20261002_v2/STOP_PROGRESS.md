@@ -13,7 +13,7 @@ evaluation of the final 20,054,016-step checkpoint on 2026-10-05 (job 3203602)
 also scored 0/32 successful stops and 0/32 surviving STOP. Two trials terminated
 before STOP; the other 30 terminated within 0.25–1.88 s after STOP (median 1.04 s).
 Excessive tilt was the termination reason in 24/32 trials. The stopping objective
-remains unmet. See the [motion replay and diagnosis](../../stop-training-report.md#final-checkpoint-motion-replay-and-diagnosis--2026-10-05).
+remains unmet. See the [motion replay and diagnosis](../../report-archive/data/notes/stop-training-report.md#final-checkpoint-motion-replay-and-diagnosis--2026-10-05).
 
 Source: `dash_joy3_lr_s2` at 180,486,144 steps.
 Bundle SHA-256: `b095ad572cb80db7704018e3fd3f41cb05c073f2dda103ca54f4927a753beaeb`.

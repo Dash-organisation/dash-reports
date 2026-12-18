@@ -56,7 +56,7 @@ Run directory: `RLframework/runs/cad_v2_gait11_s0` under that root.
 Log: `RLframework/logs/cad-v2-gait11-3223293.out` under that root.
 Frozen source and manifest are archived alongside this file.
 
-[Design and retained lessons](../../gait11-experiment-report.md).
+[Design and retained lessons](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait11-experiment-report.md).
 The four new actor commands depend on simulated contacts; hardware requires a
 validated estimator and runtime changes. Results are simulation-only.
 

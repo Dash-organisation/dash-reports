@@ -8,14 +8,14 @@ use Europe/Zurich. Planned outcomes are distinguished from measured results.
 in any recorded evaluation. Final standing holds: timed 32/32, feedback 30/32.
 Final walking retention passed only for timed. Both selected keepers remain the
 source, which is also what the automatic multi-seed assessments/videos evaluate.
-Metrics and plots downloaded; see [STOP-06 outcome](../../../../report/data/notes/experiments/stop06_20261012_v1/STATUS.md).
+Metrics and plots downloaded; see [STOP-06 outcome](../../../experiments/stop06_20261012_v1/STATUS.md).
 
 2026-10-12: user approved [STOP-06](stop06-experiment-report.md), a matched comparison
 of timed and feedback HOLD transitions, each with up to five million new steps.
 Both arms retain rehearsal and strict keeper selection, use a longer settling
 window and permit temporary retention regressions through a grace/patience guard.
 Settling-time diagnostics, graphs, three-seed assessment and replay are automated.
-Submission observations are recorded in [STOP-06 status](../../../../report/data/notes/experiments/stop06_20261012_v1/STATUS.md).
+Submission observations are recorded in [STOP-06 status](../../../experiments/stop06_20261012_v1/STATUS.md).
 Array **3216469** was submitted: timed arm running on `i03`, feedback arm queued
 behind it at 19:50:47 Europe/Zurich. All 33 SCITAS preflight tests passed.
 
@@ -24,20 +24,20 @@ behind it at 19:50:47 Europe/Zurich. All 33 SCITAS preflight tests passed.
 standing retention failed; moving-stop success remained 0/32. The selected keeper
 therefore remains the source policy. Three-seed assessment and replay rendering
 completed; no moving-stop successes were observed and no follow-on job was launched.
-See [STOP-05 outcome and evidence](../../../../report/data/notes/experiments/stop05_20261012_v1/STATUS.md).
+See [STOP-05 outcome and evidence](../../../experiments/stop05_20261012_v1/STATUS.md).
 
 2026-10-12: approved [STOP-05 low-speed moving-stop pilot](stop05-experiment-report.md)
 from the STOP-04 262,144-step keeper. Train alternating RUN/STOP at 0.25–0.5 m/s
 with continued standing/walking rehearsal, separate standing preservation checks,
 and the unchanged five-second quiet hold requirement. The final-evaluation guard
-gap is fixed. Submission and outcomes: [STOP-05 status](../../../../report/data/notes/experiments/stop05_20261012_v1/STATUS.md).
+gap is fixed. Submission and outcomes: [STOP-05 status](../../../experiments/stop05_20261012_v1/STATUS.md).
 Job **3216384** was confirmed running on `i35` at 18:46:42 Europe/Zurich.
 All 25 SCITAS preflight tests passed. Training results are pending.
 
-2026-10-12: the [report workspace](../../../../report/data/report/README.md) now collects the experiment
+2026-10-12: the [report workspace](../../../../report/README.md) now collects the experiment
 story, current control architecture, seven figures, five labeled simulation videos,
 evaluation criteria, presentation outline, copied evidence and a rebuild script.
-Use the [local visual gallery](../../../../report/data/report/index.html) for reviewing figures and clips.
+Use the [local visual gallery](../../../../report/index.html) for reviewing figures and clips.
 The collection preserves the distinction between near-stance HOLD results and
 unvalidated stopping from motion; a STOP-03 replay video is still missing locally.
 
@@ -72,7 +72,7 @@ Completed run (STOP-01B):
 - Snapshot `/home/rizkalla/running_robot_experiments/stop01_20261002_v2`.
 - Run `RLframework/runs/dash_stop01b_s0`; log `RLframework/logs/dash-stop01-3200768.out`.
 - Archive SHA-256: `9f6ba2575401f4feeee5d0e54108ba0481e84c8b2bc8b37d0b3377bed9f395b9`.
-- [STOP-01B source manifest](../../../../report/data/notes/stop01b-source-manifest.json).
+- [STOP-01B source manifest](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/stop01b-source-manifest.json).
 - Seven tests passed on the cluster; actor/estimator restoration parity passed.
 - Full GPU stepping preflight passed. The reward-budget guard passed; critic
   initialization completed (16 rollouts, 1,048,576 samples), and `ckpt_0.msgpack`
@@ -170,9 +170,9 @@ separate ablations before assigning causality.
 
 Artifacts in `RLframework/results/stop01_replay/`:
 
-- [Half-speed video, trial 1](../../../../report/data/RLframework/results/stop01_replay/final_stop_1mps.mp4)
-- [Speed, tilt, joint motion and reward plot](../../../../report/data/RLframework/results/stop01_replay/final_stop_1mps_diagnostics.png)
-- [Per-trial diagnostics and provenance](../../../../report/data/RLframework/results/stop01_replay/final_stop_trace.json)
+- [Half-speed video, trial 1](../../../../RLframework/results/stop01_replay/final_stop_1mps.mp4)
+- [Speed, tilt, joint motion and reward plot](../../../../RLframework/results/stop01_replay/final_stop_1mps_diagnostics.png)
+- [Per-trial diagnostics and provenance](../../../../RLframework/results/stop01_replay/final_stop_trace.json)
 - `final_stop_trace.npz`: recorded poses, actions, gait parameters, physical
   diagnostics, reward components and metadata for all 32 trials.
 - `dash_stop01b_final.npz`: exported final actor for the interactive CPU player.
@@ -218,7 +218,7 @@ Initial diagnostic run (STOP-01A, cancelled):
 - Run: `RLframework/runs/dash_stop01_s0` inside that snapshot.
 - Slurm log: `RLframework/logs/dash-stop01-3200744.out` inside that snapshot.
 - Archive SHA-256: `208298aa9eabb67ebf22471037f8d3728cb467938993ea638ee7bbeef1338bda`.
-- Local source manifest: [stop01-source-manifest.json](../../../../report/data/notes/stop01-source-manifest.json).
+- Local source manifest: [stop01-source-manifest.json](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/stop01-source-manifest.json).
 
 Exact submission, from the snapshot directory:
 
@@ -413,11 +413,11 @@ jobs do not depend on later edits in the shared checkout. The snapshot manifest
 records SHA-256 hashes, the base Git commit and the experiment definition.
 The original bundle and existing policies are retained.
 
-Initial measured artifacts: [STOP-01A progress](../../../../report/data/notes/experiments/stop01_20261002_v1/STOP_PROGRESS.md),
-[baseline trials](../../../../report/data/notes/experiments/stop01_20261002_v1/stop_baseline.json).
+Initial measured artifacts: [STOP-01A progress](../../../experiments/stop01_20261002_v1/STOP_PROGRESS.md),
+[baseline trials](../../../experiments/stop01_20261002_v1/stop_baseline.json).
 
-Current measured artifacts: [STOP-01B progress](../../../../report/data/notes/experiments/stop01_20261002_v2/STOP_PROGRESS.md),
-[baseline trials](../../../../report/data/notes/experiments/stop01_20261002_v2/stop_baseline.json).
+Current measured artifacts: [STOP-01B progress](../../../experiments/stop01_20261002_v2/STOP_PROGRESS.md),
+[baseline trials](../../../experiments/stop01_20261002_v2/stop_baseline.json).
 The local progress renderer also exposes `time/env_steps` from the training CSV;
 this reporting-only adjustment is outside the immutable v2 training snapshot.
 
@@ -437,7 +437,7 @@ Compare STOP-03 best/final quietness conditions, then conditionally continue fro
 the best keeper with standing/walking rehearsal in PPO. Record videos, regression
 guards and a three-seed assessment; do not automatically start transition training.
 Submitted job **3215784**, confirmed queued (Priority) at 11:00:20 Europe/Zurich.
-All 22 SCITAS preflight tests passed. [STOP-04 status](../../../../report/data/notes/experiments/stop04_20261012_v1/STATUS.md).
+All 22 SCITAS preflight tests passed. [STOP-04 status](../../../experiments/stop04_20261012_v1/STATUS.md).
 
 STOP-03 completion, confirmed after connection retry: job 3205920 finished normally
 in 26 min 28 s at 2,031,616 PPO steps. Imitation raised five-second standing holds
@@ -446,7 +446,7 @@ from 0/32 to 21/32 while retaining walking. The best hold keeper is PPO step
 strict five-second holds to 14/32; walking retention passed throughout. This is
 standing from near-stance resets, not yet stopping from motion. See the
 [measured STOP-03 outcome](stop03-experiment-report.md#completed-pilot-measured-results)
-and [current status](../../../../report/data/notes/experiments/stop03_20261007_v1/STATUS.md). No follow-on run was
+and [current status](../../../experiments/stop03_20261007_v1/STATUS.md). No follow-on run was
 submitted during this check.
 
 2026-10-07: approved [STOP-03 imitation-assisted standing pilot](stop03-experiment-report.md).
@@ -457,7 +457,7 @@ this comparison. Record source, post-imitation, and PPO evaluations separately.
 The user's credit-efficiency request concerns Codex credits; automatic cluster
 reporting and batched checks reduce assistant usage.
 Submitted as SCITAS job **3205920**; confirmed queued (Priority) at 19:00:36
-Europe/Zurich. See [STOP-03 status](../../../../report/data/notes/experiments/stop03_20261007_v1/STATUS.md).
+Europe/Zurich. See [STOP-03 status](../../../experiments/stop03_20261007_v1/STATUS.md).
 
 2026-10-07: STOP-02 standing job 3204982 completed normally at 2,031,616 steps,
 but all four post-update evaluations scored 0/32 five-second holds. Final walking

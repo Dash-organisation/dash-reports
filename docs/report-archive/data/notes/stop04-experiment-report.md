@@ -92,7 +92,7 @@ checks that rehearsal affects the actor, not estimator, critic or log standard
 deviation. The job repeats all tests before physics or training.
 
 Prepared implementation is not a result. Record actual job status and diagnosis
-in [the snapshot status](../../../../report/data/notes/experiments/stop04_20261012_v1/STATUS.md) after submission.
+in [the snapshot status](../../../experiments/stop04_20261012_v1/STATUS.md) after submission.
 No outcome or improvement is claimed until measured.
 
 ## Submission

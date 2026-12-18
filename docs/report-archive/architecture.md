@@ -8,8 +8,8 @@ terms affect training rewards and evaluation, not actor sensor inputs. Motor
 effort is already observed through six torque channels per history frame:
 simulated applied torque during training, and current-derived torque estimates
 in the deployment code. This is not a separate raw-current observation channel.
-See [CLEARANCE-01 results](../clearance01-experiment-report.md) and
-[CLEARANCE-02 contract](../clearance02-experiment-report.md). No new hardware
+See [CLEARANCE-01 results](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/clearance01-experiment-report.md) and
+[CLEARANCE-02 contract](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/clearance02-experiment-report.md). No new hardware
 validation or post-submission job status is implied by this documentation update.
 
 ## Flat-feet baseline (25 October 2026)
@@ -29,8 +29,8 @@ it is not an independently trained automatic startup controller.
 
 Job 3226505 completed 200M steps. Better speed tracking does not resolve all gait
 quality problems: short contact interruptions can evade completed-cycle symmetry
-termination. See the [results](../flatfeet-symmetry-v1.md) and
-[project handoff](../../PROJECT_CONTEXT.md). The updates below describe earlier
+termination. See the [results](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/flatfeet-symmetry-v1.md) and
+[project handoff](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/PROJECT_CONTEXT.md). The updates below describe earlier
 experiments, rather than the latest deployment status.
 
 ## WALK-01 update
@@ -41,7 +41,7 @@ fresh, retains the 384-input/47-action policy interface and six-motor PD control
 and disables STOP/standing tasks. The same 41 gait parameters plus six residuals
 control locomotion; no step-order supervisor is present. Homing is the starting
 configuration, not a separately trained startup controller. See the
-[WALK-01 contract](../walk01-experiment-report.md).
+[WALK-01 contract](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/walk01-experiment-report.md).
 
 ## SPEED-01 update (19 October 2026)
 
@@ -54,7 +54,7 @@ phase or STOP command. Signed world-X speed is the objective, with posture,
 control, energy, thermal and actual-contact sliding costs. Running or hopping
 can be successful under this objective; clean alternating walking is not assured.
 This remains simulation work, without physical-robot validation. See the
-[reward and evaluation contract](../speed01-experiment-report.md).
+[reward and evaluation contract](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/speed01-experiment-report.md).
 
 ## GAIT-11 update (19 October 2026)
 
@@ -67,7 +67,7 @@ support presence; the 47-action motor-control interface is unchanged.
 These commands use simulation contact information. Hardware requires a validated
 contact/step estimator and matching supervisor; the existing deployment runtime
 does not yet support this observation layout. See the
-[GAIT-11 design and retained reward lessons](../gait11-experiment-report.md).
+[GAIT-11 design and retained reward lessons](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait11-experiment-report.md).
 
 The following sections document the earlier STOP-03 architecture and deployment
 path, rather than claiming GAIT-11 has already been deployed.

@@ -106,7 +106,7 @@ Les tests sont décrits dans `SimToReal/DASH01_plan_tests_bruit_moteurs.md`.
 
 - Même ondulation des cames : ΔI par tick 5.4 A (D) et 4.6 A (G), contre 6–10 A aux runs 3 et 4. Le
   rythme de la boucle n'en est pas la cause.
-- Le fichier du run (`DASH01_run5_2026-11-20/policyrun_20260822_081716.csv`) donne les gains demandés
+- Le fichier du run (`2026-11-20_run5/policyrun_20260822_081716.csv`) donne les gains demandés
   à chaque tick :
 
   | | kd = 5 (le max) | Δkp par tick, rms (max) | marche de couple Δkp × erreur, rms (max) |

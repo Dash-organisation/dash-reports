@@ -1,6 +1,6 @@
 {
   "collection_date": "2026-10-12",
-  "generated_at_utc": "2026-12-18T11:07:23.203896+00:00",
+  "generated_at_utc": "2026-12-18T11:44:03.173041+00:00",
   "inputs": [
     {
       "source": "docs/experiments/stop01_20261002_v2/best_stop_eval.json",
@@ -541,8 +541,8 @@
     "README.md": "6cf4497d919b260ffc9fc4c55d8684d4503af084f0ac549f2326da5b3c6da89a",
     "cleanup-20261027.json": "15627fe1d8d26d873856f9be28abd0a3492e96538def5c643d13614237c05886",
     "cleanup-source-hashes.json": "1c0f4211c0fa1ed8dcd6f9edac0c0052d43f6443347f352715b25596fa1e60e2",
-    "clearance01-videos.html": "204dc142f2306be7f03dc2e0a5d2b06f632961fe49739b7f01b7597e63270a81",
-    "clearance02-videos.html": "13660ee048c40e0c8010fedff229cadd2688b2d04764beb589bb87fe1aecca2b",
+    "clearance01-videos.html": "43707ee6fb09ba7d62a395fd325cadd5b85e7945185a82a8a4f7bb48cae87fea",
+    "clearance02-videos.html": "c512bb1b58c918bf537e7b69f47bac8b430fa0c89998a10655ddb9656e17f975",
     "data/clearance01/evaluations.csv": "6400038c1348693b840090d59da4dbed2c09a637b87f9232e33f8afa8ce0f58e",
     "data/clearance01/replay-bouts.csv": "c3da2b915f41c12c153a28e9a5b82a102b674e57bfc143e1f4981c922f4804da",
     "data/clearance01/replay-clearance.npz": "b435fc3715f5ff3027f9d0ddd28cdca53b22b69cef22906bfd7bf7dd964445f7",
@@ -1106,13 +1106,13 @@
     "figures/walking_retention.pdf": "7a368389ca464f9b7ff60d11a8cc168a570d87055609d9fc5ba2822a1dfd93ad",
     "figures/walking_retention.png": "04d10fe6a22b8040933d27e9c86208ccaed888c03ce025fd001f610a30b3eeb7",
     "figures/walking_retention.svg": "9f56074aa418d03793694d8a68bae73d9564720359f447e35819906c55b38122",
-    "flatfeet-videos.html": "6920974b717668910dd9fd9e0232f046bac7582035c609d5cc1306f15ecfba26",
-    "gait04-videos.html": "1dc03c38ed8ed5567443e05dfb4a14556f3d379a8702671eb460332ac0d5ce23",
-    "gait06-videos.html": "b178cf4a1bcde16b2ff11aa1aee467b35e0c5126b572a3c61a800c596662a28c",
-    "gait07-videos.html": "872af7dc59624ae0ef351de3dbbd94c0e9867f8529e4ad1b06c3707382c52aa9",
-    "gait08-videos.html": "58e9148c25bd11157fd33b93a625f50f68c6123003c87e0331a5ba5778274768",
-    "gait09-videos.html": "2620d643741ea413ab1285b60e1de4f062c2e22ff75146063b0e03c3cea35b68",
-    "gait11-videos.html": "b33464e4f3fd3fe4b1d70421934045f80a3e129eb62de72ccca19461c481105f",
+    "flatfeet-videos.html": "11a2ce7a59dbf0741405264281b1c0d8c25035f654e655ab9837064760633dff",
+    "gait04-videos.html": "024b0a4e63527dd34c096cf2814a2b293ee582c90acd726d12e752e57621ead9",
+    "gait06-videos.html": "a6e6df35c251d6947fab5d4a69773049e7a4aa16a30cae7dbe19ecdd5dc566e7",
+    "gait07-videos.html": "caf8a27a558cc63790cdd14cf4adce5ba7c021ecf92320f37035054692b92091",
+    "gait08-videos.html": "4a78978c0fea25961ebb4583c6192117270383afb7e11723c9f03ba7d8297392",
+    "gait09-videos.html": "ce5d8d543957bbdd7552553432c366a1f14f1168194dd3590dbca20443d75fb7",
+    "gait11-videos.html": "fe9fc274458645a3844c3656f8da644b86fc3cdc6ea051764dbd2758ba079641",
     "index.html": "57c8778c07a086596c46b3074f5bdbe6928a6444a0626124fe156db045089a78",
     "policy-transfer01-videos.html": "52d64b151049d528d9f70710d5fadf4623b273a410052009c108d79448301776",
     "quiet-push01-videos.html": "e824abea21fe506c9ff00823a7bc2c0e4469759b1abf1922634868f1bff145b5",
@@ -1183,7 +1183,7 @@
     "scripts/update_final_challenges.py": "3d7bed280c12f20d7722343a97c3b35f9bcfde165bcc5976fac6640a67b49626",
     "scripts/update_midterm_speaker_notes.py": "fa384a62e20503aaafec62b164024f3690643e2de115d2f596d6e054ec7f1a60",
     "scripts/update_midterm_stopping.py": "c9438e25b75ca79ed231ee9af2ecc909ec29cc9c73e6d5875951f92d54029995",
-    "semester-report-outline.md": "a2da103d4ab847d5cfa43c0aab4d3b9ae116e6db9d0a2ea2689a44e40d5476ef",
+    "semester-report-outline.md": "958075314bb91bd888a86963541c6133c6495f3789a5d8a2caa077870f5fedeb",
     "standing03-videos.html": "b3d7ba896ba46de62a0f0b2b2545f6f7032fdaffe7ee44cd4d6caefa0fe41c1e",
     "standing04-videos.html": "a28763f2c49056af06aba1df8bbf8bb1b6739fbe97f4f1f232f6f9f57215a40e",
     "tables/cad_v2_mass_audit.csv": "f9e285f38ff53f8c6c31086f086109e2cd2ce5845baa2a21443067288dc9cd31",
@@ -1262,8 +1262,8 @@
     "videos/walk01_final_0.25mps.mp4": "c1673fe8810b2c31a1283d60f7dec0ab9a6fe78dc5d37ef11c2324462589da83",
     "videos/walk01_final_0.75mps.mp4": "c03ed873736a42c4c8e8611e8a1bb7111c252e025b2c25c4dc87de216f27e515",
     "videos/walk01_final_1.50mps.mp4": "e24e9e7eed00c2bcc736552f400241fc567c9833b104e4f6c6da195847356fc7",
-    "walk01-cpu-previews.html": "71348e7be7116af753aa132664a35433551bc821a9075855c5c0b744c6d66f0c",
-    "walk01-diagnostics.html": "751b222f9ca02f8eccd9686ea8a3b0e99675a338ca320f62c66b03f70887427b",
-    "walk01-videos.html": "99d0b49fc590c717a36b3cd6bf23c647f06ea53f5555fb69036ed233cea623fb"
+    "walk01-cpu-previews.html": "d0ffc3b18e8e2addc3fc4a8338cb8d29a0d045ee0c512c8bfb77c909ee4ab435",
+    "walk01-diagnostics.html": "a910557cbff3a3e27dc3b53b4286ecc04be05db719cf94417c8c675acd69864b",
+    "walk01-videos.html": "c22a52b7624b9396c154cdc59d066524b4fa30ab7fe83e26e8fc4004f9f447ee"
   }
 }

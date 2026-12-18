@@ -54,4 +54,4 @@ regularization. This validates a moving reference's reward budget, not the new
 policy's performance or its eventual convergence.
 
 Check with `ssh rizkalla@izar.hpc.epfl.ch 'squeue -j 3223896'` using your configured
-SCITAS authentication. [Experiment and reward contract](../../speed01-experiment-report.md).
+SCITAS authentication. [Experiment and reward contract](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/speed01-experiment-report.md).

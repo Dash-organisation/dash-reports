@@ -31,7 +31,7 @@ Downloaded evidence: `selection.json`, `progress.csv`, `eval.csv`, `best_eval.js
 `best.json`, `final.json`. No new job was submitted during this status check.
 
 Subsequent video request: replay job **3219901** completed; three recorded trials
-are linked in the [report](../../gait02-experiment-report.md). At targets 0.20 and
+are linked in the [report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait02-experiment-report.md). At targets 0.20 and
 0.35 m/s the trials survived 25 s; at 0.50 m/s the robot fell at 20.31 s. Flight
 fractions of 2.27–4.61% show that strict walking has not yet been achieved in these
 examples. Replay metadata is `best_gait_trace.json`; no new training was launched.
@@ -41,4 +41,4 @@ Remote root: `/home/rizkalla/running_robot/experiments/gait02_20261014_v1`.
 
 Reward formulas/coefficients and physical plant match GAIT-01. The longer stage
 restarts optimizer and schedules while retaining weights and observation statistics.
-See [report](../../gait02-experiment-report.md) and [source manifest](source-manifest.json).
+See [report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait02-experiment-report.md) and [source manifest](source-manifest.json).

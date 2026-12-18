@@ -28,7 +28,7 @@ Log: `RLframework/logs/cad-v2-gait04-3220118.out`.
 Run: `RLframework/runs/cad_v2_gait04_s0`.
 This is a dated record, not a live scheduler dashboard.
 
-See the [experiment report](../../gait04-experiment-report.md) and
+See the [experiment report](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait04-experiment-report.md) and
 [source manifest](source-manifest.json). Best candidates are diagnostic unless
 they pass the unchanged gait-quality criteria.
 

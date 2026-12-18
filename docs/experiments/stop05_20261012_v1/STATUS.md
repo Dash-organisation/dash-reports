@@ -25,7 +25,7 @@ the first policy evaluation and learning results are not yet available.
 - Source: STOP-04 selected keeper at step 262,144, with frozen STOP-03 rehearsal.
 - Budget: 1M new steps, rounded to 1,048,576; one GPU; two-hour job limit.
   Scheduler time remaining is a wall-time limit, not a training completion estimate.
-- Protocol: [STOP-05 experiment report](../../stop05-experiment-report.md).
+- Protocol: [STOP-05 experiment report](../../report-archive/data/notes/stop05-experiment-report.md).
 
 Local preflight: 25 tests, 24 passed and one JAX-dependent test skipped.
 SCITAS CPU preflight: all 25 tests passed. Slurm script syntax check passed.

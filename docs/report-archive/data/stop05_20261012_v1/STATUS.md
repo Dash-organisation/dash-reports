@@ -10,8 +10,8 @@ The keeper remains the source policy (zero new steps). Automatic assessment
 completed: 0/32 moving stops on each of three seeds, with standing holds of
 29/32, 32/32 and 29/32. Replay recording and rendering both succeeded; the chosen
 clip is an unsuccessful qualifying approach, not a successful stop. No new job
-was launched. See [assessment](../../../../report/data/stop05_20261012_v1/MOTION_ASSESSMENT.md), [guard record](../../../../report/data/stop05_20261012_v1/guard_stop.json)
-and [evaluation records](../../../../report/data/stop05_20261012_v1/stop_evaluations.jsonl). Artifacts remain in the remote run.
+was launched. See [assessment](../../../experiments/stop05_20261012_v1/MOTION_ASSESSMENT.md), [guard record](../../../experiments/stop05_20261012_v1/guard_stop.json)
+and [evaluation records](../../../experiments/stop05_20261012_v1/stop_evaluations.jsonl). Artifacts remain in the remote run.
 
 ## Submission observation
 
@@ -25,7 +25,7 @@ the first policy evaluation and learning results are not yet available.
 - Source: STOP-04 selected keeper at step 262,144, with frozen STOP-03 rehearsal.
 - Budget: 1M new steps, rounded to 1,048,576; one GPU; two-hour job limit.
   Scheduler time remaining is a wall-time limit, not a training completion estimate.
-- Protocol: [STOP-05 experiment report](../../../../report/stop05-experiment-report.md).
+- Protocol: [STOP-05 experiment report](../notes/stop05-experiment-report.md).
 
 Local preflight: 25 tests, 24 passed and one JAX-dependent test skipped.
 SCITAS CPU preflight: all 25 tests passed. Slurm script syntax check passed.

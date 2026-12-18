@@ -11,9 +11,9 @@ remain to be prepared before training.
 
 ## Inputs and user confirmations
 
-- Original: [`EXPORT_assembly-v34_closed.xml`](../../dash-01CAD-v2/EXPORT_assembly_closed/EXPORT_assembly-v34_closed.xml)
+- Original: [`EXPORT_assembly-v34_closed.xml`](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/dash-01CAD-v2/EXPORT_assembly_closed/EXPORT_assembly-v34_closed.xml)
   and its 15 STL meshes. No source geometry, joint transforms or limits changed.
-- Authoritative physical properties: [`inerties_masses.pdf`](../../dash-01CAD-v2/properties/inerties_masses.pdf),
+- Authoritative physical properties: [`inerties_masses.pdf`](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/dash-01CAD-v2/properties/inerties_masses.pdf),
   17 pages, covering 14 named part types. The single Foot entry is applied to
   both feet; their exported meshes have identical hashes.
 - The user confirmed that the torso/hip masses **include motors and battery**.
@@ -22,11 +22,11 @@ remain to be prepared before training.
   All COMs and tensors are therefore applied directly. No inferred frame
   rotation or translation is applied.
 
-The reviewed [property table](../../dash-01CAD-v2/properties/mass_properties.json)
+The reviewed [property table](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/dash-01CAD-v2/properties/mass_properties.json)
 retains the original units, both sets of inertia tensors, page references and
-PDF hash. The [mapping](../../dash-01CAD-v2/properties/body_mapping.json) records
+PDF hash. The [mapping](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/dash-01CAD-v2/properties/body_mapping.json) records
 each XML body and the payload assumption. The
-[machine-readable audit](../../dash-01CAD-v2/generated/audit.json) records input
+[machine-readable audit](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/dash-01CAD-v2/generated/audit.json) records input
 hashes, per-body results, loop gaps and validation details.
 
 ## Corrections
@@ -147,7 +147,7 @@ the reviewed JSON and needs only the existing NumPy/MuJoCo dependencies.
 
 Update, 14 October: the floating base, six motors, four rigid linkage loops,
 sole contacts and simulation reset are now implemented. The user confirmed
-unchanged motors and no Achilles springs. See [GAIT-01](../gait01-experiment-report.md)
+unchanged motors and no Achilles springs. See [GAIT-01](https://github.com/leorizkallah/DASH-01/blob/1650134567a631479c4af326fac2c14cb4de3fa1/docs/gait01-experiment-report.md)
 for validation and walking training. Its exact nominal pose is not a robust
 standing or hardware homing solution; the user will provide homing later.
 The checklist below records the integration work identified at import time.

@@ -20,5 +20,5 @@ selected warm start has 0.0383 m/s approach velocity-estimator error. Its untrai
 standing baseline is 0/32; a nominal fixed-stance feasibility probe passes 31/32.
 
 Automatic cluster reports: `RLframework/runs/dash_stop02_stand_s0/STOP_PROGRESS.md`.
-See [experiment log](../../stop02-experiment-report.md) for findings and the command
+See [experiment log](../../report-archive/data/notes/stop02-experiment-report.md) for findings and the command
 to refresh local metrics. Later speed stages are not scheduled yet.
