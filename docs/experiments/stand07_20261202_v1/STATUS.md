@@ -22,7 +22,7 @@ hold are reported separately. The frozen parent and final policy also receive
 a noise-only test with ±0.8° encoder-zero error and 6–22 ms drive delay.
 
 The first pilot runs in `/home/rizkalla/running_robot_experiments/stand07_20261202_v1/`
-on Izar. [Slurm script](../../../BalanceRL/slurm/izar_stand07.sbatch)
+on Izar. [Slurm script](https://github.com/Dash-organisation/dash-sim2real/blob/main/BalanceRL/slurm/izar_stand07.sbatch)
 
 Slurm accepted job `3273369` on 2 December 2026. Its log is
 `stand07-pilot-3273369.out`. The frozen source archive SHA-256 is

@@ -124,10 +124,10 @@ for visibility. This is not a trained posture or evidence of balance.
 
 ## Code and reproducibility
 
-[`prepare_cad_v2.py`](../../RLframework/model/prepare_cad_v2.py) implements the v2
+[`prepare_cad_v2.py`](https://github.com/Dash-organisation/dash-sim2real/blob/main/RLframework/model/prepare_cad_v2.py) implements the v2
 import and audit, exposed through the existing `make_plant.py --cad-v2` entry.
 It reuses the body-inertial patching helper extracted from
-[`apply_identified.py`](../../controller/identification/apply_identified.py).
+[`apply_identified.py`](https://github.com/Dash-organisation/dash-sim2real/blob/main/controller/identification/apply_identified.py).
 The old identification CLI retains its permissive handling of missing names;
 the v2 path requires an exact body mapping. Historical flat-foot model outputs
 and policies are unchanged.

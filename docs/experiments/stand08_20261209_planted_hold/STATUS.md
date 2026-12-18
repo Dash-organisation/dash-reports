@@ -52,7 +52,7 @@ bank, the saved best at 22,118,400 steps recorded 94 planted completions,
 guard within 2.01 seconds, and all eight replays crossed the 50 mm sole drift
 limit.
 
-The [v3 deployment bundle](../../../controller/deploy/bundles/stand08_planted_hold_s2_best_3284663.npz)
+The [v3 deployment bundle](https://github.com/Dash-organisation/dash-sim2real/blob/main/controller/deploy/bundles/stand08_planted_hold_s2_best_3284663.npz)
 contains the saved best. It passed 600 ticks of simulation-to-runtime parity
 and a five-second mock run with zero late ticks and no clamping. The controller
 and policy panel support its per-joint stiffness floors.

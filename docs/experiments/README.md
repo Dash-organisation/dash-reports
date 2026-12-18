@@ -18,8 +18,8 @@ report links and SCITAS paths remain stable.
 | `gait01_20261014_v2` | Fresh walking pilot; numerical validation, no standing prerequisite | [Status](gait01_20261014_v2/STATUS.md) |
 | `stop01_20261002_v1` | Initial STOP pilot | [Progress](stop01_20261002_v1/STOP_PROGRESS.md) |
 | `stop01_20261002_v2` | STOP-01B fine-tuning; 20M steps | [Progress](stop01_20261002_v2/STOP_PROGRESS.md) |
-| `stop02_20261006_v1` | Initial feasibility diagnostic; output serialization issue | [Experiment log](../stop02-experiment-report.md) |
-| `stop02_20261006_v2` | Corrected ramp/stance diagnostics | [Experiment log](../stop02-experiment-report.md) |
+| `stop02_20261006_v1` | Initial feasibility diagnostic; output serialization issue | [Experiment log](../report-archive/data/notes/stop02-experiment-report.md) |
+| `stop02_20261006_v2` | Corrected ramp/stance diagnostics | [Experiment log](../report-archive/data/notes/stop02-experiment-report.md) |
 | `stop02_20261006_v3` | Standing PPO pilot; 0/32 holds | [Status](stop02_20261006_v3/STATUS.md) |
 | `stop03_20261007_v1` | Imitation-assisted standing; best 21/32 holds | [Status](stop03_20261007_v1/STATUS.md) |
 | `stop04_20261012_v1` | Paired diagnosis and conditional rehearsal pilot | [Status](stop04_20261012_v1/STATUS.md) |

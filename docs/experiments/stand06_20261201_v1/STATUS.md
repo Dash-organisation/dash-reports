@@ -4,7 +4,7 @@ On 1 December 2026 the simulated torso pitched −2.92° when the average sole
 pitch was level. The inclinometer on DASH-01 read 0° in the captured pose.
 The soles differed by 1.20°, so pitching the torso alone cannot bring both
 soles flat. The initial preflight paused training for review of the joint
-zeros or model geometry. [Training plan, §6](../../sim2real/DASH01_plan_config_entrainement_2026-11-30.md)
+zeros or model geometry. [Training plan, §6](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/sim2real/DASH01_plan_config_entrainement_2026-11-30.md)
 
 | Model joint | Measured position (deg) |
 | --- | ---: |
@@ -16,7 +16,7 @@ zeros or model geometry. [Training plan, §6](../../sim2real/DASH01_plan_config_
 | `thigh_R` | −8.55 |
 
 The joint angles and inclinometer reading come from the 30 November
-hardware capture. [Robot journal, §5.16](../../sim2real/DASH01_journal_2026-11-30.md#516-la-pose-déquilibre-mesurée-et-le-modèle-nuit)
+hardware capture. [Robot journal, §5.16](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/sim2real/DASH01_journal_2026-11-30.md#516-la-pose-déquilibre-mesurée-et-le-modèle-nuit)
 
 | Simulated pose | Left sole pitch, torso level | Right sole pitch, torso level | Torso pitch, mean sole pitch level |
 | --- | ---: | ---: | ---: |
@@ -24,18 +24,18 @@ hardware capture. [Robot journal, §5.16](../../sim2real/DASH01_journal_2026-11-
 | Measured joint angles | +3.5200° | +2.3177° | −2.9189° |
 
 The check used MuJoCo 3.13.0 and
-[`stand_xshape_measured.xml`](../../../BalanceRL/model/stand_xshape_measured.xml)
+[`stand_xshape_measured.xml`](https://github.com/Dash-organisation/dash-sim2real/blob/main/BalanceRL/model/stand_xshape_measured.xml)
 (Git blob `7637aecb0c4e008a2ba994320373d4b7095ffeae`). Starting from the
 `stand` keyframe with the torso level, the check fixed the actuated joints to
 the measured angles and used `solve_leg` with `PASSIVE` for each leg. The
 maximum closure residual was below 1e−12 m. The `on_floor` helper levels the
 mean sole pitch and grounds the lowest contact pad. The local check omitted
 the visual meshes in memory and retained the explicit inertias, contact boxes
-and linkage constraints. [Kinematic helpers](../../../tools/twin/pelvis_lut.py)
+and linkage constraints. [Kinematic helpers](https://github.com/Dash-organisation/dash-sim2real/blob/main/tools/twin/pelvis_lut.py)
 
 The journal’s roughly −10° result comes from a fixed-gain simulation that lets
 the joints settle. This check fixes them at the measured positions. The
-reported −3.6° IMU reading is a separate sensor calibration offset. [Robot journal, §§5.15–5.16](../../sim2real/DASH01_journal_2026-11-30.md#515-premier-équilibre-trouvé-au-curseur-bassin-nuit)
+reported −3.6° IMU reading is a separate sensor calibration offset. [Robot journal, §§5.15–5.16](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/sim2real/DASH01_journal_2026-11-30.md#515-premier-équilibre-trouvé-au-curseur-bassin-nuit)
 
 ## Simulation training target
 
@@ -43,7 +43,7 @@ Léo-Paul authorized proceeding in simulation after the preflight. The
 measured angles were projected onto a stance with both feet supported before
 recomputing the nominal spring preload. The resulting target shifts each
 measured motor angle by at most 0.175°, with −2.895° torso pitch.
-[Reference and equilibrium audit](../../../BalanceRL/model/quiet_xshape_measured_fwd.json)
+[Reference and equilibrium audit](https://github.com/Dash-organisation/dash-sim2real/blob/main/BalanceRL/model/quiet_xshape_measured_fwd.json)
 
 The `quiet_xshape_measured_fwd` preset reuses the QUIET-01v2 no-push task and
 five reset rungs. All generated starts stay within ±20 mm of the reference
@@ -51,7 +51,7 @@ pelvis position relative to the feet and ±2° of its pitch. Independent
 retention evaluation lasts 30 seconds. A cold start avoids importing a policy
 whose action offsets, damping and observation normalization were learned
 relative to the old stance. Izar runs seed 2 for up to 100 million steps.
-[Slurm script](../../../BalanceRL/slurm/izar_stand06.sbatch)
+[Slurm script](https://github.com/Dash-organisation/dash-sim2real/blob/main/BalanceRL/slurm/izar_stand06.sbatch)
 
 ## Izar submission
 
@@ -107,7 +107,7 @@ seed 1234 and the original held-out start poses and noise keys.
 ## Deployment bundle
 
 The 44,236,800-step checkpoint was exported as a
-[v3 balance bundle](../../../controller/deploy/bundles/stand06_xshape_measured_fwd_best.npz).
+[v3 balance bundle](https://github.com/Dash-organisation/dash-sim2real/blob/main/controller/deploy/bundles/stand06_xshape_measured_fwd_best.npz).
 The compressed bundle is 936,337 bytes with SHA-256
 `4013d81228379ac93e0e1d7dd3c48cbc1568ed86c5bdcf3fe04b93f2f72eebc8`.
 The 600-tick parity check passed. The largest action difference was

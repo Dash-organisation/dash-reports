@@ -6,8 +6,8 @@ Overleaf template to the standing evidence and the locomotion annex material.
 The [project summary](semester-summary.md) covers the inherited platform,
 locomotion experiments, standing policies, robot trials and deployment checks
 through 9 December 2026. The [figure library](figures/semester-2026/README.md)
-has the curated files, captions and source records. The [project timeline](../../HISTORY.md)
-and [experiment catalogue](../rl/EXPERIMENTS.md) link to the underlying work.
+has the curated files, captions and source records. The [project timeline](https://github.com/Dash-organisation/dash-sim2real/blob/main/HISTORY.md)
+and [experiment catalogue](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/rl/EXPERIMENTS.md) link to the underlying work.
 
 The [STAND-08 evaluation table](../../report/tables/semester-stand08-followup-20261209.csv)
 covers all 15 matched evaluations. The [failure map](../../report/figures/semester-2026/standing/stand08-planted-failures.png)

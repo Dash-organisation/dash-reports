@@ -16,7 +16,7 @@ environments. The preset is `stand08_quiet_provisional`.
 The job started on node `i28`, detected one CUDA device, and logged its first
 PPO update at 18,432 steps with KL 0.0002 and mean commanded Kp of 179 N·m/rad.
 
-The [provisional model](../../../BalanceRL/model/stand_xshape_measured_home_dec06.xml)
+The [provisional model](https://github.com/Dash-organisation/dash-sim2real/blob/main/BalanceRL/model/stand_xshape_measured_home_dec06.xml)
 projects P5 onto the current rigid twin's loaded equilibrium. The largest
 change to an encoder angle is 0.167° and the fitted torso pitch is +0.768°.
 The reset bank contains 320 training and 80 each promotion and evaluation

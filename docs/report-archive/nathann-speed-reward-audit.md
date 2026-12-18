@@ -14,8 +14,8 @@ Nathann already implemented **continuous maximum-speed training** in the current
 MJX family: `dash_sprint`, with `objective="speed"`. This is the closest starting
 point for the proposed experiment. It rewards signed forward speed, not tracking
 0.15 or 0.25 m/s. It has no finish line or stop phase. The code is in
-[`RLframework/config.py`](../../RLframework/config.py), `_DASH_SPRINT`, and
-[`RLframework/env.py`](../../RLframework/env.py), `DashEnvV2._reward`.
+[`RLframework/config.py`](https://github.com/Dash-organisation/dash-sim2real/blob/main/RLframework/config.py), `_DASH_SPRINT`, and
+[`RLframework/env.py`](https://github.com/Dash-organisation/dash-sim2real/blob/main/RLframework/env.py), `DashEnvV2._reward`.
 
 The older **3.06 m/s runner** used a related but different objective: finish a
 100 m sprint and then stop. Its saved configuration and measured result are

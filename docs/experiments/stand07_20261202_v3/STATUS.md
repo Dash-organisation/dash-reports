@@ -26,7 +26,7 @@ with the last torque and the command history primed from the hold.
 The train, probe and test banks use separate random seeds. The fixed
 push-ladder evaluation uses held-out handovers, including its 0 N group.
 The original no-push gate still uses the matched STAND-06 reset bank.
-[Reset builder](../../../BalanceRL/tools/build_handover_bank.py)
+[Reset builder](https://github.com/Dash-organisation/dash-sim2real/blob/main/BalanceRL/tools/build_handover_bank.py)
 
 The bank contains 512 training starts, 96 probe starts and 96 held-out
 starts. All 704 completed the handover with a finite state and an upright

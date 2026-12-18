@@ -2,9 +2,11 @@
 
 Reports, galleries, videos and heavy data of the DASH-01 project. The code is in [`dash-sim2real`](https://github.com/Dash-organisation/dash-sim2real).
 
-**This repo is a full mirror, read-only for day-to-day work.** Léo-Paul's report workspace lives in `dash-sim2real/report/`, where only files under 1 MiB are committed. This repo also holds the heavy files (videos, progress logs, archives, traces). It is updated from a `dash-sim2real` clone with `tools/sync_reports.sh --push`, which copies `report/`, `docs/experiments/` and `RLframework/results/` here at the same paths and never deletes anything.
+This repo is the only home of the reports, the experiment records and the raw robot logs. New ones are written here directly. Until December 2026 it was a mirror of `dash-sim2real`, which no longer holds these folders.
 
-The `report/`, `docs/experiments/` and `RLframework/results/` paths are **the same as in the old repo** (DASH-01@3574ddd). The HTML galleries point into these three folders, and `python report/scripts/build_report.py --frozen` checks the file hashes, so do not move them.
+The `report/`, `docs/experiments/` and `RLframework/results/` paths are the same as in the old repo (DASH-01@3574ddd). Do not move them: the HTML galleries link into these three folders, and `report/manifest.json` lists the hash of every file in `report/`. After a change in `report/`, refresh it with `python report/scripts/build_report.py --manifest-only`.
+
+Some of the scripts in `report/scripts/` replay policies or record videos, so they import `BalanceRL/` or `RLframework/` and expect the code next to `report/`. To run one again, check out the tag `stand08-training-2026-12-13` of `dash-sim2real`, which holds both. The tools in `dash-sim2real` that write reports or records write into this repo, in a clone next to theirs (`../dash-reports`, or the folder given by `DASH_REPORTS_DIR`).
 
 ## Galleries by series
 
@@ -22,15 +24,18 @@ Open the `.html` files from a local clone, in the browser. The entries link to `
 | QUIET-01v2 | [`report/quiet01v2-videos.html`](report/quiet01v2-videos.html) | [QUIET-01 v1, v2](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/rl/EXPERIMENTS.md#quiet-01-v1-v2) |
 | QUIET-PUSH-01 | [`report/quiet-push01-videos.html`](report/quiet-push01-videos.html) | [QUIET-PUSH-01](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/rl/EXPERIMENTS.md#quiet-push-01) |
 
-Léo-Paul's write-ups are in `report/*.md`; [`report/README.md`](report/README.md) is the entry point.
+STAND-06, STAND-07 and STAND-08 have no gallery. Their records are in [`docs/experiments/`](docs/experiments/) and their figures in [`report/figures/semester-2026/`](report/figures/semester-2026/).
+
+Start from [`report/README.md`](report/README.md) for Léo-Paul's reports. His detailed write-ups and the work log are in [`docs/report-archive/`](docs/report-archive/).
 
 ## Other folders
 
 | Folder | Contents |
 | --- | --- |
-| `docs/experiments/` | complete experiment records, including files over 1 MB (`progress.csv`…). Files under 1 MB are also in `dash-sim2real` |
+| `docs/experiments/` | experiment records, one folder per run: configuration, metrics, status, source manifest |
+| `docs/report-archive/` | Léo-Paul's write-ups per series, semester summary and work log |
 | `RLframework/results/` | results read by the galleries |
-| `sim2real-logs/` | raw black-box data of runs 3 to 9 (2026-11-17 to 11-20) and the plan C benches: `.bbseg`, `.bbdump`, CSV, JSON, NPZ. The `ANALYSE.md` analyses (in French) are also in `dash-sim2real/docs/sim2real/Logs/`, with English summaries in `dash-sim2real/docs/sim2real/README.md` |
+| `sim2real-logs/` | raw robot data: black box and runs 3 to 9 (2026-11-17 to 11-20), plan C benches, motor benches of 2026-11-25 and 11-30, black box of the 2026-12-16 runs. The analyses (in French) are in `dash-sim2real/docs/sim2real/`, with English summaries in its `README.md` |
 
 This is a plain git repo, **without LFS**. No file is larger than 25 MB. We will move to LFS if the repo grows past 2 to 3 GB.
 
