@@ -1,0 +1,409 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<div style="border:1px solid #888;padding:10px 14px;margin:12px auto;max-width:960px;font:14px/1.5 sans-serif"><b>Status (added 2026-12-18):</b> decision taken; no blade foot was designed or built. Still valid as the starting point if someone reopens the blade foot.<br>
+<b>Date of the study:</b> 2026-09-14. <b>Language:</b> French.<br>
+<b>Where things are now:</b> The code cited (<code>walk_mit/</code>, <code>leg2d/</code>, <code>training/</code>) is in <a href="https://github.com/nathmo/running_robot/tree/f4d2cae/"><code>nathmo/running_robot</code></a>, at commit <code>f4d2cae</code>. The working files <code>FACTS.md</code>, <code>CONTRADICTIONS.md</code>, <code>OPEN_QUESTIONS.md</code>, <code>findings/</code> and <code>proto/</code> are not published, and the two theses are not either. The questions that are still open are in <a href="README.md"><code>README.md</code></a>.</div>
+
+<title>Verdict pied-lame DASH-01</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+:root{
+  --paper:#F4F6F8; --surface:#FFFFFF; --surface-2:#EDF0F4;
+  --ink:#15181D; --ink-2:#3D454F; --muted:#5E6771;
+  --rule:#DBE0E6; --rule-2:#C3CBD4;
+  --accent:#2C5F8A; --accent-soft:#E4EDF5;
+  --amber:#8A5A06; --amber-soft:#FBF0DC; --amber-rule:#C9922C;
+  --neg:#9C2F27; --neg-soft:#F7E6E4;
+  --pos:#2C6A4B; --pos-soft:#E3F0E9;
+  --shadow:0 1px 2px rgba(21,24,29,.06), 0 6px 20px -12px rgba(21,24,29,.18);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#13161A; --surface:#1A1E24; --surface-2:#21262D;
+    --ink:#E9EDF1; --ink-2:#C3CBD4; --muted:#939DA8;
+    --rule:#2B313A; --rule-2:#3A424C;
+    --accent:#7FB0DA; --accent-soft:#1C2A37;
+    --amber:#D6A24E; --amber-soft:#2A2214; --amber-rule:#8A6A24;
+    --neg:#E08A80; --neg-soft:#2E1D1B;
+    --pos:#77BF9B; --pos-soft:#16261F;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 6px 20px -12px rgba(0,0,0,.6);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#13161A; --surface:#1A1E24; --surface-2:#21262D;
+  --ink:#E9EDF1; --ink-2:#C3CBD4; --muted:#939DA8;
+  --rule:#2B313A; --rule-2:#3A424C;
+  --accent:#7FB0DA; --accent-soft:#1C2A37;
+  --amber:#D6A24E; --amber-soft:#2A2214; --amber-rule:#8A6A24;
+  --neg:#E08A80; --neg-soft:#2E1D1B;
+  --pos:#77BF9B; --pos-soft:#16261F;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 6px 20px -12px rgba(0,0,0,.6);
+}
+*{box-sizing:border-box}
+body{
+  background:var(--paper); color:var(--ink);
+  font-family:"IBM Plex Serif",Georgia,"Times New Roman",serif;
+  font-size:16.5px; line-height:1.62;
+  margin:0; padding-inline:20px; padding-block:0;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:830px; margin-inline:auto; padding-block:0 72px}
+h1,h2,h3,.sans,th,.label,.tag,.btn{font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.mono,code,.num{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+code{font-size:.86em; background:var(--surface-2); padding:.1em .34em; border-radius:3px; color:var(--ink-2);
+  word-break:break-word}
+
+/* ---------- masthead ---------- */
+header{border-bottom:2px solid var(--ink); padding-block:38px 16px; margin-bottom:34px}
+.eyebrow{font-size:11.5px; letter-spacing:.13em; text-transform:uppercase; color:var(--muted);
+  font-weight:600; display:flex; flex-wrap:wrap; gap:8px 18px; margin-bottom:20px}
+h1{font-size:clamp(29px,5.6vw,44px); line-height:1.08; font-weight:600; margin:0 0 14px;
+  letter-spacing:-.021em; text-wrap:balance}
+.standfirst{font-size:18px; color:var(--ink-2); margin:0 0 22px; max-width:62ch}
+.meta{display:flex; flex-wrap:wrap; gap:6px 26px; font-size:12.5px; color:var(--muted);
+  font-family:"IBM Plex Sans",sans-serif; padding-bottom:4px}
+.meta b{font-weight:600; color:var(--ink-2); font-variant-numeric:tabular-nums}
+
+/* ---------- verdict ---------- */
+.verdict{background:var(--surface); border:1px solid var(--rule); border-top:3px solid var(--neg);
+  border-radius:2px; padding:26px 26px 22px; box-shadow:var(--shadow); margin-bottom:12px}
+.verdict .tag{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.1em;
+  text-transform:uppercase; color:var(--neg); background:var(--neg-soft);
+  padding:5px 11px; border-radius:2px; margin-bottom:15px}
+.verdict p{margin:0 0 12px; font-size:18.5px; line-height:1.5}
+.verdict p:last-child{margin-bottom:0}
+.verdict strong{font-weight:600}
+.confidence{display:flex; flex-wrap:wrap; gap:10px 28px; margin-top:18px; padding-top:16px;
+  border-top:1px solid var(--rule); font-family:"IBM Plex Sans",sans-serif; font-size:13.5px}
+.confidence div{flex:1 1 220px}
+.confidence span{display:block; font-size:11px; letter-spacing:.1em; text-transform:uppercase;
+  color:var(--muted); font-weight:600; margin-bottom:3px}
+
+/* ---------- sections ---------- */
+section{margin-top:46px}
+h2{font-size:13px; letter-spacing:.12em; text-transform:uppercase; font-weight:700; color:var(--accent);
+  margin:0 0 6px; display:flex; align-items:baseline; gap:11px}
+h2 .n{font-family:"IBM Plex Mono",monospace; color:var(--muted); font-weight:500; font-size:12px}
+.h2sub{font-size:25px; font-family:"IBM Plex Sans",sans-serif; font-weight:600; letter-spacing:-.015em;
+  margin:0 0 18px; line-height:1.22; text-wrap:balance}
+p{margin:0 0 16px; max-width:68ch}
+.lede{font-size:17.5px; color:var(--ink-2)}
+
+/* ---------- the correction callout: boldness spent once ---------- */
+.correction{background:var(--amber-soft); border:1px solid var(--amber-rule);
+  border-left:5px solid var(--amber-rule); border-radius:2px; padding:24px 26px; margin:26px 0}
+.correction .label{font-size:11.5px; letter-spacing:.11em; text-transform:uppercase;
+  font-weight:700; color:var(--amber); margin-bottom:11px}
+.correction p{max-width:none}
+.correction p:last-child{margin-bottom:0}
+.eqn{font-family:"IBM Plex Mono",monospace; font-size:14.5px; background:var(--surface);
+  border:1px solid var(--amber-rule); border-radius:2px; padding:13px 15px; margin:15px 0;
+  overflow-x:auto; white-space:nowrap; color:var(--ink)}
+.eqn b{color:var(--amber); font-weight:600}
+
+/* ---------- tables ---------- */
+.tw{overflow-x:auto; margin:20px 0; border:1px solid var(--rule); border-radius:2px; background:var(--surface)}
+table{border-collapse:collapse; width:100%; font-size:14.5px; min-width:480px}
+th{font-size:11px; letter-spacing:.09em; text-transform:uppercase; font-weight:600; color:var(--muted);
+  text-align:left; padding:11px 14px; border-bottom:1px solid var(--rule-2); vertical-align:bottom;
+  background:var(--surface-2)}
+td{padding:12px 14px; border-bottom:1px solid var(--rule); vertical-align:top; line-height:1.5;
+  font-family:"IBM Plex Sans",sans-serif}
+tr:last-child td{border-bottom:none}
+.num,td .num{font-variant-numeric:tabular-nums; white-space:nowrap}
+td strong{font-weight:600}
+.ok{color:var(--pos); font-weight:600}
+.no{color:var(--neg); font-weight:600}
+
+/* ---------- verdict split: demolished / held ---------- */
+.split{display:grid; grid-template-columns:repeat(auto-fit,minmax(285px,1fr)); gap:18px; margin:22px 0}
+.col{background:var(--surface); border:1px solid var(--rule); border-radius:2px; padding:20px 22px}
+.col.d{border-top:3px solid var(--neg)}
+.col.h{border-top:3px solid var(--pos)}
+.col h3{font-size:12px; letter-spacing:.1em; text-transform:uppercase; font-weight:700; margin:0 0 14px}
+.col.d h3{color:var(--neg)} .col.h h3{color:var(--pos)}
+.col ol,.col ul{margin:0; padding-left:19px; font-size:14.5px; line-height:1.55;
+  font-family:"IBM Plex Sans",sans-serif}
+.col li{margin-bottom:11px} .col li:last-child{margin-bottom:0}
+.col li b{font-weight:600}
+
+/* ---------- chart ---------- */
+figure{margin:24px 0; background:var(--surface); border:1px solid var(--rule); border-radius:2px;
+  padding:22px 22px 16px}
+figcaption{font-family:"IBM Plex Sans",sans-serif; font-size:12.5px; color:var(--muted);
+  margin-top:12px; line-height:1.5; padding-top:12px; border-top:1px solid var(--rule)}
+.chart-wrap{overflow-x:auto}
+svg{display:block; max-width:100%; height:auto}
+
+/* ---------- plan ---------- */
+.plan{border:1px solid var(--rule); border-radius:2px; overflow:hidden; margin:22px 0;
+  background:var(--surface)}
+.step{display:grid; grid-template-columns:88px 1fr; gap:0; border-bottom:1px solid var(--rule)}
+.step:last-child{border-bottom:none}
+.step .when{background:var(--surface-2); padding:16px 14px; font-family:"IBM Plex Mono",monospace;
+  font-size:12px; color:var(--muted); font-weight:500; border-right:1px solid var(--rule); line-height:1.4}
+.step .body{padding:16px 18px}
+.step .body b{font-family:"IBM Plex Sans",sans-serif; font-weight:600; font-size:15px;
+  display:block; margin-bottom:5px}
+.step .body p{margin:0; font-size:14px; font-family:"IBM Plex Sans",sans-serif; color:var(--ink-2); max-width:none}
+.gate{font-family:"IBM Plex Mono",monospace; font-size:12.5px; margin-top:7px; color:var(--ink);
+  background:var(--surface-2); border-radius:2px; padding:6px 9px; display:inline-block}
+.stop{background:var(--neg-soft); border-left:4px solid var(--neg); padding:17px 20px; border-radius:2px;
+  margin:20px 0; font-family:"IBM Plex Sans",sans-serif; font-size:14.5px; line-height:1.55}
+.stop b{color:var(--neg); font-weight:700}
+
+/* ---------- cost strip ---------- */
+.cost{display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:1px;
+  background:var(--rule); border:1px solid var(--rule); border-radius:2px; margin:22px 0}
+.cost div{background:var(--surface); padding:17px 18px}
+.cost span{display:block; font-size:11px; letter-spacing:.1em; text-transform:uppercase;
+  color:var(--muted); font-weight:600; font-family:"IBM Plex Sans",sans-serif; margin-bottom:6px}
+.cost b{font-family:"IBM Plex Mono",monospace; font-size:21px; font-weight:600; letter-spacing:-.02em;
+  display:block; font-variant-numeric:tabular-nums}
+.cost small{font-family:"IBM Plex Sans",sans-serif; font-size:12.5px; color:var(--muted);
+  display:block; margin-top:4px}
+.cost .keep b{color:var(--pos)} .cost .drop b{color:var(--muted); text-decoration:line-through}
+
+/* ---------- asks ---------- */
+ol.asks{padding-left:0; list-style:none; margin:20px 0; counter-reset:ask}
+ol.asks li{counter-increment:ask; display:grid; grid-template-columns:30px 1fr; gap:14px;
+  padding:14px 0; border-bottom:1px solid var(--rule); font-family:"IBM Plex Sans",sans-serif; font-size:14.5px}
+ol.asks li:last-child{border-bottom:none}
+ol.asks li::before{content:counter(ask,decimal-leading-zero); font-family:"IBM Plex Mono",monospace;
+  font-size:12px; color:var(--muted); font-weight:500; padding-top:3px}
+ol.asks b{font-weight:600; display:block}
+ol.asks em{font-style:normal; color:var(--muted); font-size:13px}
+
+footer{margin-top:52px; padding-top:22px; border-top:1px solid var(--rule-2);
+  font-family:"IBM Plex Sans",sans-serif; font-size:13px; color:var(--muted); line-height:1.6}
+footer b{color:var(--ink-2); font-weight:600}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important; transition:none!important}}
+@media (max-width:560px){
+  .step{grid-template-columns:1fr}
+  .step .when{border-right:none; border-bottom:1px solid var(--rule); padding:10px 14px}
+}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow"><span>DASH-01 · REHAssist EPFL</span><span>Étude pied-lame</span><span>Vagues 0 à 4, closes</span></div>
+  <h1>Verdict pied-lame DASH-01</h1>
+  <p class="standfirst">Cinq agents, quatre vagues, 82 claims, 19 sources archivées. Une campagne qui a commencé par une erreur — la mienne — et qui s'est terminée en la trouvant.</p>
+  <div class="meta">
+    <span>Rendu le <b>14.09.2026</b></span>
+    <span>Branche <b class="mono">research/blade-foot</b></span>
+    <span>Dépôt au commit <b class="mono">f4d2cae</b>, <b>intouché</b></span>
+  </div>
+</header>
+
+<div class="verdict">
+  <div class="tag">Verdict — NO-GO</div>
+  <p><strong>Ne pas engager le prochain semestre sur un pied-lame</strong> — non parce que l'idée est mauvaise, mais parce qu'elle n'est ni <strong>dimensionnable</strong> ni <strong>falsifiable</strong> dans l'état actuel du dossier.</p>
+  <p>Dépenser d'abord <strong>3 jours-homme de mesures, à 0 CHF et 0 h·GPU</strong>, qui trancheront davantage que les 203 h·GPU que la campagne s'apprêtait à demander.</p>
+  <div class="confidence">
+    <div><span>Confiance sur le NO-GO</span>Élevée — trois piliers indépendants, dont deux sont des lectures directes du dépôt que j'ai vérifiées moi-même.</div>
+    <div><span>Confiance sur la réorientation</span>Moyenne — le gain du workspace sort d'un seul calcul, sur un modèle qui porte ses propres réserves.</div>
+  </div>
+</div>
+
+<section>
+  <h2><span class="n">01</span> Le fait central</h2>
+  <p class="h2sub">Le chiffre qui motivait la campagne mesurait autre chose que ce que j'avais écrit</p>
+  <p class="lede">En vague 0, j'ai mis en tête du brief un résultat tiré du dépôt : « à raideur identique, retirer le préload multiplie l'affaissement de stance par 7,6 ». Comme une lame est un ressort pur sans préload, cela paraissait le premier obstacle à instruire. Les quatre agents l'ont lu avant de produire. La vague 3, mandatée pour attaquer, a montré que c'était une mauvaise lecture.</p>
+
+  <div class="correction">
+    <div class="label sans">Correction — C-RED-002, arbitrée C-ORCH-009</div>
+    <p>Le « préload » que le plant oppose à zéro n'est pas le préload physique du ressort. C'est un <strong>offset de réglage de posture</strong>, six fois plus grand.</p>
+    <div class="eqn">M = k · (q_stand − springref) = 28.65 × (−0.201849 + 0.7) = <b>14.27 N·m</b></div>
+    <p><code>q_stand</code> vient de <code>dash01.xml:175</code>, <code>springref</code> de <code>build_model.py:150</code>. Le code nomme lui-même ce chiffre : « <em>~14 N·m of stance preload</em> » (<code>env.py:497</code>). Or <code>ANKLE_SPRINGREF</code> est un réglage de posture — « <em>toe-DOWN neutral so the long foot rests on its toe ball</em> » — et le préload physique de <strong>2,27 N·m</strong> n'est <strong>pas modélisé du tout</strong> : <code>build_model.py:145-146</code> le déclare explicitement, marqué TODO.</p>
+    <p>Avec le vrai M₀, le même calcul donne <strong>1,16×</strong>, pas 7,6×. L'effet du préload physique est marginal.</p>
+  </div>
+
+  <p><strong>Trois conséquences.</strong> D'abord, <strong>Q-009 se dissout</strong> : l'équivalent-lame d'un offset de moment est un simple précintrage θ₀ = M₀/k, soit <span class="num">2,34°</span> à k = 350 N·m/rad et <span class="num">1,09°</span> à k = 750, c'est-à-dire <span class="num">6 à 13 mm</span> de décalage de pointe. Ce n'est pas un obstacle de fabrication — <strong>c'est la définition d'une lame en J ou en C</strong>.</p>
+  <p>Ensuite, le protocole de 203 h·GPU bâti pour répondre à cette question est bien construit mais sa cible n'existe plus. <strong>Ne pas le lancer tel quel.</strong></p>
+  <p>Enfin, cela <em>explique</em> une anomalie que la vague 1 avait signalée sans la comprendre : <code>blade-biomech</code> obtenait un moment requis de 2,6 N·m qu'il jugeait « implausiblement faible ». Avec M₀ = 14,27 le calcul reboucle sur <span class="num">16,4 N·m</span>, du bon ordre pour un demi-poids de corps à 0,2 m de levier. <strong>L'anomalie était le symptôme, pas du bruit.</strong></p>
+</section>
+
+<section>
+  <h2><span class="n">02</span> Les trois chiffres qui portent la décision</h2>
+  <p class="h2sub">Tous vérifiés à la main, aucun repris sur parole</p>
+  <div class="tw"><table>
+    <thead><tr><th style="width:22%">Chiffre</th><th>Ce qu'il établit</th><th style="width:26%">Contrôle indépendant</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><strong class="num">14,27 N·m</strong><br><span style="color:var(--muted)">contre <span class="num">2,27</span></span></td>
+        <td>Le « préload » du plant est un artefact de posture ; le préload physique n'est pas modélisé. Le pilier qui motivait la campagne tombe.</td>
+        <td class="ok">Le code écrit lui-même « ~14 N·m » à <code>env.py:497</code></td>
+      </tr>
+      <tr>
+        <td><strong class="num">0,196 m</strong><br><span style="color:var(--muted)">et non <span class="num">0,3115</span></span></td>
+        <td>Le Foot est à 51° nez en bas : le levier d'une force verticale vaut 0,3115·cos 51°. Toutes les conversions de raideur du dossier sont fausses d'un facteur <span class="num">2,53</span> (en r²). La fourchette cible 150–1000 N·m/rad est <strong>dominée par ce choix de r</strong>, pas par la physique.</td>
+        <td class="ok">0,3865·sin 51° = <span class="num">0,300 m</span> retrouve le « ~28 cm » de hauteur de talon du dossier, par une tout autre voie</td>
+      </tr>
+      <tr>
+        <td><strong class="num">−0,10 à −0,20 m/s</strong><br><span style="color:var(--muted)">certains</span></td>
+        <td>Le coût en masse de la lame est chiffrable et négatif ; son gain est <code>NOT DOCUMENTED</code>. Le workspace, rang 1 de la thèse, vaut dix fois plus.</td>
+        <td class="ok">Contrôle du modèle v = 2·X·f : 2 × 1,10 × 3,4 = <span class="num">7,48</span> ≈ le 7,4 m/s du dossier</td>
+      </tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2><span class="n">03</span> Le coût d'opportunité</h2>
+  <p class="h2sub">Ce que vaut un semestre, selon où on le met</p>
+  <figure>
+    <div class="chart-wrap">
+    <svg viewBox="0 0 700 226" role="img" aria-label="Effet sur la vitesse : lame de −0,20 à −0,10 m/s, anisotropie +0,65 m/s, workspace de +0,60 à +1,25 m/s.">
+      <!-- scale: x = 150 + (v + 0.5) * 380/2.0  -> v from -0.5 to +1.5 -->
+      <g font-family="IBM Plex Mono, monospace" font-size="11" fill="var(--muted)">
+        <text x="245" y="215" text-anchor="middle">−0,5</text>
+        <text x="340" y="215" text-anchor="middle">0</text>
+        <text x="435" y="215" text-anchor="middle">+0,5</text>
+        <text x="530" y="215" text-anchor="middle">+1,0</text>
+        <text x="625" y="215" text-anchor="middle">+1,5</text>
+      </g>
+      <g stroke="var(--rule)" stroke-width="1">
+        <line x1="245" y1="28" x2="245" y2="196"/>
+        <line x1="435" y1="28" x2="435" y2="196"/>
+        <line x1="530" y1="28" x2="530" y2="196"/>
+        <line x1="625" y1="28" x2="625" y2="196"/>
+      </g>
+      <line x1="340" y1="20" x2="340" y2="200" stroke="var(--ink-2)" stroke-width="1.5"/>
+
+      <!-- lame: -0.20 to -0.10  => x 302 to 321 -->
+      <rect x="302" y="36" width="19" height="26" fill="var(--neg)"/>
+      <text x="292" y="54" text-anchor="end" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="600" fill="var(--ink)">Pied-lame</text>
+      <text x="330" y="54" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="var(--neg)">−0,20 à −0,10 · certain</text>
+
+      <!-- anisotropie: point +0.65 => x 558.5 -->
+      <rect x="340" y="90" width="123.5" height="26" fill="var(--accent)" opacity="0.5"/>
+      <text x="292" y="108" text-anchor="end" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="600" fill="var(--ink)">Anisotropie</text>
+      <text x="472" y="108" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="var(--accent)">+0,65 · rang 2</text>
+
+      <!-- workspace: +0.60 to +1.25 => x 454 to 577.5 -->
+      <rect x="340" y="144" width="114" height="26" fill="var(--pos)" opacity="0.35"/>
+      <rect x="454" y="144" width="123.5" height="26" fill="var(--pos)"/>
+      <text x="292" y="162" text-anchor="end" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="600" fill="var(--ink)">Workspace</text>
+      <text x="586" y="162" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="var(--pos)">+0,60 à +1,25 · rang 1</text>
+
+      <text x="340" y="14" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="11" letter-spacing="1.2" fill="var(--muted)">EFFET SUR LA VITESSE (m/s)</text>
+    </svg>
+    </div>
+    <figcaption>Récupérer la moitié du « fold territory » perdu au snap-through du genou parallèle (0,42 m) vaut <strong>+0,60 m/s</strong> en régime couple et <strong>+1,25 m/s</strong> en régime bande passante. La lame coûte 0,10 à 0,20 m/s de masse distale, de façon certaine, pour un gain qui n'est documenté nulle part. <strong>Le workspace est le rang 1 de la thèse et personne ne l'a instruit</strong> — ni la thèse au-delà de la recommandation, ni cette campagne.</figcaption>
+  </figure>
+  <p><strong>Une réserve que je maintiens contre la red team.</strong> Elle juge partiellement la lame au mètre par seconde, or la thèse l'avait explicitement placée <em>hors</em> du classement vitesse : c'est une erreur de catégorie. L'argument qui emporte vraiment la décision n'est ni l'arithmétique ni le coût d'opportunité — c'est que les trois bénéfices revendiqués de la lame (moment de contact, CoP mobile, restitution distale) sont <strong>tous des phénomènes de contact</strong>, que μ, <code>solref</code> et <code>solimp</code> ne sont pas mesurés, et que <strong>le robot n'a jamais touché le sol</strong>. Rien n'est falsifiable ce semestre, par aucun moyen disponible. Un projet dont le livrable central n'est falsifiable par rien n'est pas un projet de recherche, c'est un pari.</p>
+</section>
+
+<section>
+  <h2><span class="n">04</span> Ce que la red team a démoli, ce qui a tenu</h2>
+  <p class="h2sub">Un NO-GO n'annule pas le travail</p>
+  <div class="split">
+    <div class="col d">
+      <h3>Démoli</h3>
+      <ol>
+        <li><b>Le problème du préload</b>, donc Q-009, donc le protocole de 203 h·GPU bâti pour y répondre.</li>
+        <li><b>La « convergence de trois voies indépendantes »</b> vers un adoucissement. C'est une <em>chaîne</em> : robotics a écrit en premier, biomech l'a lu, sim a lu les deux. Et ATRIAS est hors sujet — ressort en série proximale, pas porte-à-faux distal. Seul Beck 2016 est un témoin réel. <em>Erreur de conception de ma part : c'est moi qui ai passé les résultats de chaque agent aux suivants.</em></li>
+        <li><b>Le verdict matériau conditionnel.</b> Erreur arithmétique : le seuil de bascule verre→carbone est placé 1,6 à 2× au-dessus de la valeur qu'il arbitre. Il ne peut jamais se déclencher — verdict à plat habillé en verdict conditionnel.</li>
+      </ol>
+    </div>
+    <div class="col h">
+      <h3>A tenu</h3>
+      <ol>
+        <li><b>La dérivation de poutre.</b> La migration du contact est un adoucissement net : moment ∝ L, enfoncement ∝ L³, raideur ∝ 1/L. Vérifiée deux fois.</li>
+        <li><b>Les dix termes de reward de contact</b> qui lisent tous un geom unique par pied et <em>ne lèveraient aucune erreur</em> sur une lame : ils rendraient une courbe plausible et fausse. Le meilleur travail du dossier, et il vaut pour toute future étude de pied.</li>
+        <li><b>La BOM.</b> Provenance des prix tenue, aucun devis inventé, trois voies sur quatre écartées avec leur chiffre.</li>
+        <li><b>La lame comme atténuateur d'impact</b> — mais ce n'est pas un projet de vitesse, et il faut alors le cadrer autrement.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="n">05</span> Ce qu'il faut faire maintenant</h2>
+  <p class="h2sub">Trois jours-homme, 0 CHF, 0 h·GPU</p>
+  <p>Chaque critère pass/fail ci-dessous est posé <strong>avant</strong> exécution, ce qui est précisément le manquement qui a fait échouer l'étude de forme de pied d'août 2026.</p>
+
+  <div class="plan">
+    <div class="step"><div class="when">Jour 1<br>matin</div><div class="body">
+      <b>Mesurer μ au plan incliné, trois surfaces</b>
+      <p>C'est le paramètre dominant de toute la thèse lame, et il n'a jamais été mesuré : le μ = 1,0 du modèle est une convention, l'adhérence réelle est décrite comme « faible » sans chiffre.</p>
+      <div class="gate">pass si μ ≥ 0,7</div>
+    </div></div>
+    <div class="step"><div class="when">Jour 1<br>après-midi</div><div class="body">
+      <b>Lancer <code>grf_cop_probe.py</code> sur un run déjà enregistré</b>
+      <p>Le script est écrit et n'a pas été exécuté. C'est la seule voie vers une raideur cible dimensionnable.</p>
+      <div class="gate">pass si écart-type relatif de r·sin β &lt; 0,25 sur la fenêtre F ≥ 0,5·F_pic</div>
+    </div></div>
+    <div class="step"><div class="when">Jour 2<br>matin</div><div class="body">
+      <b>Benchmark de coût de contact — 25 lignes, une minute</b>
+      <p>Décide si un plant à contact roulant est budgétable du tout, et donc si la question « la lame apporte-t-elle un moment de contact ? » peut être tranchée par RL ce semestre.</p>
+      <div class="gate">pass si surcoût de mj_step &lt; ×1,5</div>
+    </div></div>
+    <div class="step"><div class="when">Jour 2<br>après-midi</div><div class="body">
+      <b>Mesurer r et l'assiette réelle du Foot sur la CAO</b>
+      <p>Ferme le bras de levier par la mesure au lieu de la trigonométrie, et confirme le r ≈ 65 mm déduit en vague 0.</p>
+    </div></div>
+    <div class="step"><div class="when">Jour 3</div><div class="body">
+      <b>Calculer la charge de chute, refaire le dimensionnement</b>
+      <p>À EI = 8–100 N·m². Dit si le budget de 40 g par jambe est tenable du tout, et documente le mode de ruine — le robot a déjà cassé une articulation.</p>
+    </div></div>
+  </div>
+
+  <div class="stop"><b>Règle d'arrêt, posée maintenant :</b> si μ &lt; 0,7, ou si le bras de levier effectif varie de plus de 25 % sur l'appui, le NO-GO est <b>définitif</b> et la campagne s'arrête là. Ni budget cluster ni budget matière n'y changeraient quoi que ce soit : une lame dont on ne sait pas dimensionner la raideur, ou dont le pied glisse, n'est pas dimensionnable.</div>
+
+  <div class="cost">
+    <div class="keep"><span>Option retenue</span><b>0 CHF</b><small>3 jours-homme, 0 h·GPU</small></div>
+    <div class="drop"><span>Lame, plaque catalogue</span><b>&lt; 500 CHF</b><small>1 à 2 semaines — non engagé</small></div>
+    <div class="drop"><span>Protocole Q-009</span><b>203 h·GPU</b><small>~96 soumissions — cible dissoute</small></div>
+  </div>
+  <p>Les 500 CHF ne sont pas engagés, et le délai « commander avant fin septembre » n'a pas besoin d'être tenu, puisque rien n'est commandé.</p>
+</section>
+
+<section>
+  <h2><span class="n">06</span> Ce qui reste acquis, quelle que soit la décision</h2>
+  <p class="h2sub">Six résultats indépendants de la lame</p>
+  <div class="tw"><table>
+    <thead><tr><th style="width:38%">Résultat</th><th>Pourquoi ça compte</th></tr></thead>
+    <tbody>
+      <tr><td><strong>La raideur d'ankle du code est celle d'Aebi</strong>, à un bras de levier r ≈ 65 mm</td><td>Concordance à 0,73 % sur deux quantités indépendantes. Résout une question ouverte que le dossier tenait pour inconciliable.</td></tr>
+      <tr><td><strong>La raideur mesurée du vrai ressort : <span class="num">41,4 N·m/rad</span></strong></td><td>N'était nulle part au dossier. C'est contre elle, et non contre la spec 28,65, que se lit le facteur 8× de la thèse.</td></tr>
+      <tr><td><strong>Dix termes de reward liés au contact</strong> lisent un geom unique par pied</td><td>Ils ne lèveraient aucune erreur sur une géométrie de pied non ponctuelle. Ce piège vaut pour <em>toute</em> future étude de pied.</td></tr>
+      <tr><td><strong>Une modification passive non instrumentée ne casse pas les checkpoints</strong></td><td>Contre-intuitif : c'est <em>ajouter un capteur</em> qui les orpheline, pas changer la mécanique.</td></tr>
+      <tr><td><strong>Le protocole statistique</strong> — n = 6, endpoint binaire, seuils posés d'avance</td><td>Sa cible est morte, sa méthode corrige l'échec documenté d'août 2026 et se réemploie telle quelle.</td></tr>
+      <tr><td><strong>Une erreur dans le fichier de faits se propage à tous les agents</strong></td><td>Aucun ne peut la contredire : aucun n'a d'autre source sur le robot. Les quatre ont repris la mienne. Seule la vague mandatée pour attaquer l'a vue.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2><span class="n">07</span> À mesurer, ou à demander</h2>
+  <p class="h2sub">Avant toute dépense</p>
+  <ol class="asks">
+    <li><div><b>Le coefficient de frottement du pied, mesuré</b><em>Plan incliné, une après-midi. Paramètre dominant de toute la thèse lame.</em></div></li>
+    <li><div><b>L'assiette réelle du Foot sous charge, et r ≈ 65 mm</b><em>Sur la CAO. Ferme deux questions ouvertes par la mesure au lieu de la trigonométrie.</em></div></li>
+    <li><div><b><code>memory/hardware-speed-ceiling.md</code> — à demander à N. Morand</b><em>Seule source du « 9× masse torse » et du « 0,93 m/s par kg », tous deux cités dans le code et dérivés nulle part. Le fichier est absent du dépôt.</em></div></li>
+    <li><div><b>Dimensions et référence du tube carbone de 40 g — N. Morand</b><em>C'est la pièce que la lame remplacerait, et la baseline de masse de toute l'étude.</em></div></li>
+    <li><div><b>Capteurs d'impact au pied : installés, ou seulement envisagés ? — M. Aebi</b><em>Les deux thèses se contredisent. Détermine si l'observabilité part de zéro.</em></div></li>
+    <li><div><b>Accès et coût du LPAC/MAKE hors cours</b><em>Conditionne la voie drapage maison, si le projet reprend un jour.</em></div></li>
+  </ol>
+</section>
+
+<section>
+  <h2><span class="n">08</span> La réorientation, et son statut honnête</h2>
+  <p class="h2sub">Une proposition, pas une conclusion</p>
+  <p>Le workspace est le <strong>rang 1</strong> de la thèse, vaut <strong>+0,6 à +1,25 m/s</strong>, et personne ne l'a instruit — ni la thèse au-delà de la recommandation, ni cette campagne. L'anisotropie, rang 2, vaut +0,65 m/s de moyenne sur 100 m.</p>
+  <p><strong>Mais cette proposition n'a pas été instruite ici.</strong> Elle sort d'un seul calcul de la red team, que j'ai vérifié, mais qui porte les réserves propres au modèle dont il vient. Je la recommande comme <strong>prochaine campagne</strong>, pas comme conclusion établie. La traiter autrement reproduirait exactement l'erreur de celle-ci : partir d'une hypothèse qu'on n'a pas encore attaquée.</p>
+</section>
+
+<footer>
+  <p><b>Méthode.</b> Cinq agents cloisonnés, un fichier par propriétaire, contradictions et questions en append seul, aucune fusion silencieuse. Chaque claim porte source, type et confiance ; un claim sans source est supprimé, jamais dégradé. Toutes les affirmations chiffrées reprises dans cette page ont été recalculées par l'orchestrateur, et les écarts sont consignés — dont une erreur de p-value à n = 3 (0,50 et non 0,30, dans le sens prudent) et deux erreurs de typage de source.</p>
+  <p><b>Périmètre.</b> Le dépôt <code>running_robot</code> n'a été modifié à aucun moment : <code>git status</code> vide après chacune des quatre vagues, toujours au commit <code>f4d2cae</code>. Les cinq corrections proposées au dépôt sont à transmettre à N. Morand, pas à appliquer.</p>
+  <p><b>Traçabilité.</b> Décision complète dans <a href="DECISION.md"><code>DECISION.md</code></a> ; faits et sources dans <code>FACTS.md</code> ; dix arbitrages dans <code>CONTRADICTIONS.md</code> ; dix-huit questions ouvertes dans <code>OPEN_QUESTIONS.md</code> (ces trois fichiers ne sont pas publiés). Six commits sur <code>research/blade-foot</code>, dans le dépôt local <code>Recherches</code> (non publié).</p>
+</footer>
+</div>
+
+</body></html>
