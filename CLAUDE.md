@@ -25,6 +25,8 @@ Write docs and commit messages in English.
 
 ## Workflow
 
+- New training series: the procedure is in `../dash-sim2real/docs/howto/continue_training.md` ([GitHub](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/howto/continue_training.md)). Here, it adds
+  `docs/experiments/<series>_<date>/STATUS.md` and a row in `docs/experiments/README.md`.
 - Work on a branch and open a pull request. Commit messages: `area: what changes`.
 - Ask before `git push`; never force-push (history is large, ~900 MB).
 - `../dash-sim2real` and `../dash-cad` are separate repos: do not edit, switch branches or commit in them from here.
