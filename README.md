@@ -37,7 +37,7 @@ Start from [`report/README.md`](report/README.md) for Léo-Paul's reports. His d
 | [`research/`](research/README.md) | design studies of the semester: blade foot, knee belt, Achilles rod and xshape leg. Each one starts with its decision |
 | [`journal/`](journal/2026-autumn_semester-journal.md) | week-by-week journal of the autumn 2026 semester (in French) |
 | `docs/experiments/` | experiment records, one folder per run: configuration, metrics, status, source manifest |
-| `docs/report-archive/` | Léo-Paul's write-ups per series, semester summary and work log |
+| `docs/report-archive/` | Léo-Paul's write-ups per series, semester summary and work log; `report_context/`: his notes of 14 December for writing the semester report |
 | `RLframework/results/` | results read by the galleries |
 | `sim2real-logs/` | raw robot data: black box and runs 3 to 9 (2026-11-17 to 11-20), plan C benches, motor benches of 2026-11-25 and 11-30, three videos of the simulated robot (2026-11-30), black box of the 2026-12-16 runs. Folders are named `<date>_<topic>`, like the ones in `dash-sim2real/docs/sim2real/logs/`, which hold the analyses (in French, with English summaries in the journals) |
 

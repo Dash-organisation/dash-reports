@@ -144,7 +144,7 @@ Sources : Rapport hebdo (11.11) ; git `DASH-01` (09/11) ; logs du premier run (n
 
 La politique redresse le torse sur le vrai robot, mais la boucle ne tient que 60–76 Hz ; deux plans de performance et un lancement depuis le terminal ramènent 100 Hz le 20/11.
 
-- **Stabilité statique du xshape** (testé, 16/11) — CoM dans le polygone (marge 9.9 cm vers l'arrière) ; hessienne gravitaire : kp\_crit ≈ 305 N·m/rad. Conséquence : un PD à kp 40 ne peut pas tenir le robot.
+- **Stabilité statique du xshape** (testé, 16/11) — CoM dans le polygone (marge 9.9 cm vers l'arrière) ; hessienne gravitaire : kp\_crit ≈ 305 N·m/rad (329 N·m/rad sur le modèle final `xshape-standing-f8`, la valeur du rapport et du [`pipeline/README.md` de `dash-cad`](https://github.com/Dash-organisation/dash-cad/blob/main/pipeline/README.md)). Conséquence : un PD à kp 40 ne peut pas tenir le robot.
 - **Calibration xshape et handover SET\_POS → politique** (testé, 16/11) — offsets dérivés de la pose debout, garde-fous d'armement, handover aux gains d'entraînement.
 - **Graphify sur le code** (doc, 16/11) — graphe de 6172 nœuds pour naviguer le repo.
 - **Runs 1–4** (testé, 17/11) — `deploy_to_pi.sh`, zéro pris debout, trois bugs d'entrée corrigés (gyro en °/s, IMU retournée de 180°, signe du couple), garde de workspace. La politique redresse le torse (−7° → 0°), tient \~1.6 s, mais la boucle tourne à 60 puis 76 Hz.
