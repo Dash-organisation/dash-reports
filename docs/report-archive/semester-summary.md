@@ -16,7 +16,7 @@ Nathann's work supplied the original free-base plant, locomotion policies and th
 | GAIT-01 to GAIT-11 and SPEED-01 | The CAD-v2 campaigns improved survival and some gait measures. SPEED-01 reached 0.950 m/s at its best eligible checkpoint. | Dragging, microsteps and low clearance persisted. The final SPEED-01 policy reached a higher speed and violated the joint-limit qualification. |
 | Original policy transfer | The original actor completed its 20-second replays on its original plant and fell after about 0.7 s after a direct CAD-v2 swap. | Adjusting command bounds and reset offsets removed out-of-range requests in the short replays. The falls persisted. |
 | WALK-01 and flat-feet symmetry | A fresh CAD-v2 WALK-01 checkpoint completed 28/28 nominal 30-second trials. Its mean speed error was 0.181 m/s. | The fresh run recovered sustained locomotion. Leg-motion asymmetry and episode-level clearance failures remained. |
-| CLEARANCE-01/02 | At a nominal 1.50 m/s command, CLEARANCE-01 logged 12/12 completions in the archived evaluation and 9/12 in a fresh replay. | The gap between the two evaluations remains unresolved. |
+| CLEARANCE-01/02 | At a nominal 1.50 m/s command, the selected CLEARANCE-02 checkpoint logged 12/12 completions in the archived evaluation and 9/12 in a fresh replay. | The gap between the two evaluations remains unresolved. |
 
 [STOP-03 run record](data/notes/stop03-experiment-report.md) · [October experiments](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/rl/PROJECT_CONTEXT.md#what-has-been-tried) · [Direct transfer analysis](policy-transfer01.md) · [Locomotion figures](figures/semester-2026/README.md#locomotion)
 
