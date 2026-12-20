@@ -1,3 +1,7 @@
+> **Status (added 2026-12-20):** Léo-Paul's notes for writing the semester report, made on 14 December 2026 from the project records and not updated since. They do not include the robot runs of STAND-08 on 9 and 16 December (the semester report, chapter 5; [journal of 9 December](https://github.com/Dash-organisation/dash-sim2real/blob/main/docs/sim2real/journal/2026-12-09_journal.md)). The report is the reference for results.
+> **Date of the notes:** 14 December 2026. **Language:** English.
+> **Where things are now:** the links to code go to `dash-sim2real` at tag `stand08-training-2026-12-13`, the state these notes describe. The experiment records they cite are in this repo, under `docs/experiments/` and `docs/report-archive/`.
+
 # Chronology of the semester
 
 Dates are 2026 unless noted. Conversation dates are local session-record starts normalised to UTC in the evidence ledger. Job times quoted as Zurich time are labelled by the corresponding status files. An evaluation date can be later than the training finish.
